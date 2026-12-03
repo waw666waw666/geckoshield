@@ -1,0 +1,107 @@
+1
+00:00:00,350 --> 00:00:06,028
+AI trading agents on Solana hallucinate long-tail prices and miss Token-2022 backdoors.
+
+2
+00:00:06,068 --> 00:00:12,075
+GeckoShield is a zero-hallucination security agent, MCP server, and risk-gated Blinks engine
+
+3
+00:00:12,115 --> 00:00:14,678
+powered by CoinGecko and GeckoTerminal.
+
+4
+00:00:15,028 --> 00:00:24,263
+Long-Tail Pool Radar streams 30 live Solana Mainnet pools on CoinGecko's zero-key tier (SOL $64.27).
+
+5
+00:00:24,303 --> 00:00:30,199
+At Slot 476,957,067, it flags 26 Token-2022 mints, 18 anomalies,
+
+6
+00:00:30,239 --> 00:00:36,268
+and wash-volume spikes: ishoespeed (113.1x) and Jellykit (92.6x).
+
+7
+00:00:36,568 --> 00:00:41,256
+Opening TERMINUS runs single-batch Solana RPC getMultipleAccounts.
+
+8
+00:00:41,296 --> 00:00:48,349
+Mint and freeze authorities are revoked, yet GeckoShield catches active transferFeeConfig (100 bps)
+
+9
+00:00:48,389 --> 00:00:53,722
+with mutable transferFeeConfigAuthority, plus a 6-dimension risk breakdown.
+
+10
+00:00:53,762 --> 00:01:00,496
+The 100% Grounded memo binds every [CG-xx]/[SOL-xx] citation to cryptographic SHA-256 digests.
+
+11
+00:01:00,796 --> 00:01:05,208
+Our deterministic Citation Verifier checks every due-diligence memo.
+
+12
+00:01:05,248 --> 00:01:11,887
+Injecting 5 fake price & liquidity claims triggers HALLUCINATION_BLOCKED, catching all 5 fabrications.
+
+13
+00:01:11,927 --> 00:01:17,648
+Adversarial benchmark: 50/50 (100%) catch rate, 0% false positives across 30 live memos.
+
+14
+00:01:17,688 --> 00:01:23,188
+Right: geckoshield-mcp exposes 5 MCP tools + SKILL.md for Claude Desktop and Cursor.
+
+15
+00:01:23,488 --> 00:01:29,908
+Solana Actions / Blinks v2 endpoints (/actions.json, /api/actions/attest/{mint})
+
+16
+00:01:29,948 --> 00:01:34,268
+enforce HTTP 400 refusal on CRITICAL_RUG_ALERT tokens.
+
+17
+00:01:34,308 --> 00:01:40,890
+Cleared tokens build an unsigned SPL Memo attestation carrying the SHA-256 digest,
+
+18
+00:01:40,930 --> 00:01:48,520
+verified live via Mainnet simulateTransaction: PASS at Slot 476,960,081 (60,870 CU, err=null).
+
+19
+00:01:48,820 --> 00:01:52,892
+Full Dark/Light theme parity with Solflare Wallet Standard integration,
+
+20
+00:01:52,932 --> 00:01:57,814
+plus zero-friction Read-Only Simulation mode to verify live Mainnet Memo transactions
+
+21
+00:01:57,854 --> 00:02:00,460
+without requiring a browser wallet extension.
+
+22
+00:02:00,760 --> 00:02:05,115
+Live Mainnet Risk Landscape across 30 real Solana pools:
+
+23
+00:02:05,155 --> 00:02:12,376
+26 Token-2022 mints, 2 live transferFeeConfig traps, and 8 wash-turnover anomalies (>= 10x).
+
+24
+00:02:12,626 --> 00:02:19,634
+Verification Scorecard: 50/50 hallucinations caught, 30/30 clean live memos passed,
+
+25
+00:02:19,674 --> 00:02:27,146
+25/25 Token-2022 backdoors detected (100% TPR, 0% FPR), and 15/15 offline tests passing.
+
+26
+00:02:27,446 --> 00:02:35,019
+Quickstart: pip install -e .  |  geckoshield-api  |  geckoshield-mcp  (Zero-Key, MIT License)
+
+27
+00:02:35,059 --> 00:02:42,590
+Data provided by CoinGecko (coingecko.com/en/api) | On-chain data provided by GeckoTerminal.

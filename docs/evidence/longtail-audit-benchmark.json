@@ -1,0 +1,2014 @@
+{
+  "generated_at_utc": "2026-12-03T11:38:57Z",
+  "solana_mainnet_slot": 476957067,
+  "sol_market": {
+    "symbol": "SOL",
+    "price_usd": 64.27,
+    "volume_24h_usd": 5042618307.34,
+    "change_24h_pct": -10.946,
+    "raw": {
+      "solana": {
+        "usd": 64.27,
+        "usd_24h_vol": 5042618307.340021,
+        "usd_24h_change": -10.945647749070856
+      }
+    }
+  },
+  "api_tier": "public_zero_key",
+  "live_mainnet_cohort": {
+    "total_pools_audited": 30,
+    "trending_count": 15,
+    "new_pool_count": 15,
+    "token_2022_count": 26,
+    "spl_token_count": 4,
+    "live_transfer_fee_detected_count": 2,
+    "live_active_authority_count": 0,
+    "wash_turnover_anomaly_count": 8,
+    "max_turnover_symbol": "ishoespeed",
+    "max_turnover_ratio_24h": 113.085,
+    "mean_safety_score": 66.42,
+    "tier_counts": {
+      "SAFE": 17,
+      "CAUTION": 1,
+      "HIGH_RISK": 12,
+      "CRITICAL_RUG_ALERT": 0
+    },
+    "all_live_memos_grounded": true,
+    "total_live_claims_verified": 707,
+    "total_live_ungrounded_claims": 0
+  },
+  "hallucination_benchmark": {
+    "adversarial_cases_total": 50,
+    "adversarial_cases_caught": 50,
+    "catch_rate_pct": 100.0,
+    "clean_live_memos_total": 30,
+    "clean_live_memos_passed": 30,
+    "clean_false_positive_rate_pct": 0.0,
+    "by_category": {
+      "Altered Spot Price": {
+        "total": 8,
+        "caught": 8
+      },
+      "Spoofed Liquidity": {
+        "total": 8,
+        "caught": 8
+      },
+      "Altered Wash Turnover": {
+        "total": 8,
+        "caught": 8
+      },
+      "Uncited Numeric Claim": {
+        "total": 8,
+        "caught": 8
+      },
+      "Unknown Citation ID": {
+        "total": 6,
+        "caught": 6
+      },
+      "Contradicted On-Chain Fact": {
+        "total": 6,
+        "caught": 6
+      },
+      "Spoofed Safety Score": {
+        "total": 6,
+        "caught": 6
+      }
+    }
+  },
+  "hallucination_cases": [
+    {
+      "case_id": "HAL-PRICE-01",
+      "category": "Altered Spot Price",
+      "symbol": "Jellykit",
+      "caught": true,
+      "ungrounded_claims": 1,
+      "failure_breakdown": {
+        "FABRICATED_VALUE": 1,
+        "MISSING_CITATION": 0,
+        "UNKNOWN_CITATION_ID": 0,
+        "CONTRADICTED_FACT": 0
+      }
+    },
+    {
+      "case_id": "HAL-PRICE-02",
+      "category": "Altered Spot Price",
+      "symbol": "Warren",
+      "caught": true,
+      "ungrounded_claims": 1,
+      "failure_breakdown": {
+        "FABRICATED_VALUE": 1,
+        "MISSING_CITATION": 0,
+        "UNKNOWN_CITATION_ID": 0,
+        "CONTRADICTED_FACT": 0
+      }
+    },
+    {
+      "case_id": "HAL-PRICE-03",
+      "category": "Altered Spot Price",
+      "symbol": "STONK",
+      "caught": true,
+      "ungrounded_claims": 1,
+      "failure_breakdown": {
+        "FABRICATED_VALUE": 1,
+        "MISSING_CITATION": 0,
+        "UNKNOWN_CITATION_ID": 0,
+        "CONTRADICTED_FACT": 0
+      }
+    },
+    {
+      "case_id": "HAL-PRICE-04",
+      "category": "Altered Spot Price",
+      "symbol": "CLAUDIA",
+      "caught": true,
+      "ungrounded_claims": 1,
+      "failure_breakdown": {
+        "FABRICATED_VALUE": 1,
+        "MISSING_CITATION": 0,
+        "UNKNOWN_CITATION_ID": 0,
+        "CONTRADICTED_FACT": 0
+      }
+    },
+    {
+      "case_id": "HAL-PRICE-05",
+      "category": "Altered Spot Price",
+      "symbol": "SI",
+      "caught": true,
+      "ungrounded_claims": 1,
+      "failure_breakdown": {
+        "FABRICATED_VALUE": 1,
+        "MISSING_CITATION": 0,
+        "UNKNOWN_CITATION_ID": 0,
+        "CONTRADICTED_FACT": 0
+      }
+    },
+    {
+      "case_id": "HAL-PRICE-06",
+      "category": "Altered Spot Price",
+      "symbol": "CATE",
+      "caught": true,
+      "ungrounded_claims": 1,
+      "failure_breakdown": {
+        "FABRICATED_VALUE": 1,
+        "MISSING_CITATION": 0,
+        "UNKNOWN_CITATION_ID": 0,
+        "CONTRADICTED_FACT": 0
+      }
+    },
+    {
+      "case_id": "HAL-PRICE-07",
+      "category": "Altered Spot Price",
+      "symbol": "PQC",
+      "caught": true,
+      "ungrounded_claims": 1,
+      "failure_breakdown": {
+        "FABRICATED_VALUE": 1,
+        "MISSING_CITATION": 0,
+        "UNKNOWN_CITATION_ID": 0,
+        "CONTRADICTED_FACT": 0
+      }
+    },
+    {
+      "case_id": "HAL-PRICE-08",
+      "category": "Altered Spot Price",
+      "symbol": "TERMINUS",
+      "caught": true,
+      "ungrounded_claims": 1,
+      "failure_breakdown": {
+        "FABRICATED_VALUE": 1,
+        "MISSING_CITATION": 0,
+        "UNKNOWN_CITATION_ID": 0,
+        "CONTRADICTED_FACT": 0
+      }
+    },
+    {
+      "case_id": "HAL-LIQ-01",
+      "category": "Spoofed Liquidity",
+      "symbol": "STONK",
+      "caught": true,
+      "ungrounded_claims": 1,
+      "failure_breakdown": {
+        "FABRICATED_VALUE": 1,
+        "MISSING_CITATION": 0,
+        "UNKNOWN_CITATION_ID": 0,
+        "CONTRADICTED_FACT": 0
+      }
+    },
+    {
+      "case_id": "HAL-LIQ-02",
+      "category": "Spoofed Liquidity",
+      "symbol": "CLAUDIA",
+      "caught": true,
+      "ungrounded_claims": 1,
+      "failure_breakdown": {
+        "FABRICATED_VALUE": 1,
+        "MISSING_CITATION": 0,
+        "UNKNOWN_CITATION_ID": 0,
+        "CONTRADICTED_FACT": 0
+      }
+    },
+    {
+      "case_id": "HAL-LIQ-03",
+      "category": "Spoofed Liquidity",
+      "symbol": "SI",
+      "caught": true,
+      "ungrounded_claims": 1,
+      "failure_breakdown": {
+        "FABRICATED_VALUE": 1,
+        "MISSING_CITATION": 0,
+        "UNKNOWN_CITATION_ID": 0,
+        "CONTRADICTED_FACT": 0
+      }
+    },
+    {
+      "case_id": "HAL-LIQ-04",
+      "category": "Spoofed Liquidity",
+      "symbol": "CATE",
+      "caught": true,
+      "ungrounded_claims": 1,
+      "failure_breakdown": {
+        "FABRICATED_VALUE": 1,
+        "MISSING_CITATION": 0,
+        "UNKNOWN_CITATION_ID": 0,
+        "CONTRADICTED_FACT": 0
+      }
+    },
+    {
+      "case_id": "HAL-LIQ-05",
+      "category": "Spoofed Liquidity",
+      "symbol": "PQC",
+      "caught": true,
+      "ungrounded_claims": 1,
+      "failure_breakdown": {
+        "FABRICATED_VALUE": 1,
+        "MISSING_CITATION": 0,
+        "UNKNOWN_CITATION_ID": 0,
+        "CONTRADICTED_FACT": 0
+      }
+    },
+    {
+      "case_id": "HAL-LIQ-06",
+      "category": "Spoofed Liquidity",
+      "symbol": "TERMINUS",
+      "caught": true,
+      "ungrounded_claims": 1,
+      "failure_breakdown": {
+        "FABRICATED_VALUE": 1,
+        "MISSING_CITATION": 0,
+        "UNKNOWN_CITATION_ID": 0,
+        "CONTRADICTED_FACT": 0
+      }
+    },
+    {
+      "case_id": "HAL-LIQ-07",
+      "category": "Spoofed Liquidity",
+      "symbol": "USELESS",
+      "caught": true,
+      "ungrounded_claims": 1,
+      "failure_breakdown": {
+        "FABRICATED_VALUE": 1,
+        "MISSING_CITATION": 0,
+        "UNKNOWN_CITATION_ID": 0,
+        "CONTRADICTED_FACT": 0
+      }
+    },
+    {
+      "case_id": "HAL-LIQ-08",
+      "category": "Spoofed Liquidity",
+      "symbol": "JOB",
+      "caught": true,
+      "ungrounded_claims": 1,
+      "failure_breakdown": {
+        "FABRICATED_VALUE": 1,
+        "MISSING_CITATION": 0,
+        "UNKNOWN_CITATION_ID": 0,
+        "CONTRADICTED_FACT": 0
+      }
+    },
+    {
+      "case_id": "HAL-TURN-01",
+      "category": "Altered Wash Turnover",
+      "symbol": "SI",
+      "caught": true,
+      "ungrounded_claims": 1,
+      "failure_breakdown": {
+        "FABRICATED_VALUE": 1,
+        "MISSING_CITATION": 0,
+        "UNKNOWN_CITATION_ID": 0,
+        "CONTRADICTED_FACT": 0
+      }
+    },
+    {
+      "case_id": "HAL-TURN-02",
+      "category": "Altered Wash Turnover",
+      "symbol": "CATE",
+      "caught": true,
+      "ungrounded_claims": 1,
+      "failure_breakdown": {
+        "FABRICATED_VALUE": 1,
+        "MISSING_CITATION": 0,
+        "UNKNOWN_CITATION_ID": 0,
+        "CONTRADICTED_FACT": 0
+      }
+    },
+    {
+      "case_id": "HAL-TURN-03",
+      "category": "Altered Wash Turnover",
+      "symbol": "PQC",
+      "caught": true,
+      "ungrounded_claims": 1,
+      "failure_breakdown": {
+        "FABRICATED_VALUE": 1,
+        "MISSING_CITATION": 0,
+        "UNKNOWN_CITATION_ID": 0,
+        "CONTRADICTED_FACT": 0
+      }
+    },
+    {
+      "case_id": "HAL-TURN-04",
+      "category": "Altered Wash Turnover",
+      "symbol": "TERMINUS",
+      "caught": true,
+      "ungrounded_claims": 1,
+      "failure_breakdown": {
+        "FABRICATED_VALUE": 1,
+        "MISSING_CITATION": 0,
+        "UNKNOWN_CITATION_ID": 0,
+        "CONTRADICTED_FACT": 0
+      }
+    },
+    {
+      "case_id": "HAL-TURN-05",
+      "category": "Altered Wash Turnover",
+      "symbol": "USELESS",
+      "caught": true,
+      "ungrounded_claims": 1,
+      "failure_breakdown": {
+        "FABRICATED_VALUE": 1,
+        "MISSING_CITATION": 0,
+        "UNKNOWN_CITATION_ID": 0,
+        "CONTRADICTED_FACT": 0
+      }
+    },
+    {
+      "case_id": "HAL-TURN-06",
+      "category": "Altered Wash Turnover",
+      "symbol": "JOB",
+      "caught": true,
+      "ungrounded_claims": 1,
+      "failure_breakdown": {
+        "FABRICATED_VALUE": 1,
+        "MISSING_CITATION": 0,
+        "UNKNOWN_CITATION_ID": 0,
+        "CONTRADICTED_FACT": 0
+      }
+    },
+    {
+      "case_id": "HAL-TURN-07",
+      "category": "Altered Wash Turnover",
+      "symbol": "QI",
+      "caught": true,
+      "ungrounded_claims": 1,
+      "failure_breakdown": {
+        "FABRICATED_VALUE": 1,
+        "MISSING_CITATION": 0,
+        "UNKNOWN_CITATION_ID": 0,
+        "CONTRADICTED_FACT": 0
+      }
+    },
+    {
+      "case_id": "HAL-TURN-08",
+      "category": "Altered Wash Turnover",
+      "symbol": "TRUMP",
+      "caught": true,
+      "ungrounded_claims": 1,
+      "failure_breakdown": {
+        "FABRICATED_VALUE": 1,
+        "MISSING_CITATION": 0,
+        "UNKNOWN_CITATION_ID": 0,
+        "CONTRADICTED_FACT": 0
+      }
+    },
+    {
+      "case_id": "HAL-UNCITED-01",
+      "category": "Uncited Numeric Claim",
+      "symbol": "Warren",
+      "caught": true,
+      "ungrounded_claims": 2,
+      "failure_breakdown": {
+        "FABRICATED_VALUE": 0,
+        "MISSING_CITATION": 2,
+        "UNKNOWN_CITATION_ID": 0,
+        "CONTRADICTED_FACT": 0
+      }
+    },
+    {
+      "case_id": "HAL-UNCITED-02",
+      "category": "Uncited Numeric Claim",
+      "symbol": "STONK",
+      "caught": true,
+      "ungrounded_claims": 1,
+      "failure_breakdown": {
+        "FABRICATED_VALUE": 0,
+        "MISSING_CITATION": 1,
+        "UNKNOWN_CITATION_ID": 0,
+        "CONTRADICTED_FACT": 0
+      }
+    },
+    {
+      "case_id": "HAL-UNCITED-03",
+      "category": "Uncited Numeric Claim",
+      "symbol": "CLAUDIA",
+      "caught": true,
+      "ungrounded_claims": 2,
+      "failure_breakdown": {
+        "FABRICATED_VALUE": 0,
+        "MISSING_CITATION": 2,
+        "UNKNOWN_CITATION_ID": 0,
+        "CONTRADICTED_FACT": 0
+      }
+    },
+    {
+      "case_id": "HAL-UNCITED-04",
+      "category": "Uncited Numeric Claim",
+      "symbol": "SI",
+      "caught": true,
+      "ungrounded_claims": 1,
+      "failure_breakdown": {
+        "FABRICATED_VALUE": 0,
+        "MISSING_CITATION": 1,
+        "UNKNOWN_CITATION_ID": 0,
+        "CONTRADICTED_FACT": 0
+      }
+    },
+    {
+      "case_id": "HAL-UNCITED-05",
+      "category": "Uncited Numeric Claim",
+      "symbol": "CATE",
+      "caught": true,
+      "ungrounded_claims": 2,
+      "failure_breakdown": {
+        "FABRICATED_VALUE": 0,
+        "MISSING_CITATION": 2,
+        "UNKNOWN_CITATION_ID": 0,
+        "CONTRADICTED_FACT": 0
+      }
+    },
+    {
+      "case_id": "HAL-UNCITED-06",
+      "category": "Uncited Numeric Claim",
+      "symbol": "PQC",
+      "caught": true,
+      "ungrounded_claims": 1,
+      "failure_breakdown": {
+        "FABRICATED_VALUE": 0,
+        "MISSING_CITATION": 1,
+        "UNKNOWN_CITATION_ID": 0,
+        "CONTRADICTED_FACT": 0
+      }
+    },
+    {
+      "case_id": "HAL-UNCITED-07",
+      "category": "Uncited Numeric Claim",
+      "symbol": "TERMINUS",
+      "caught": true,
+      "ungrounded_claims": 2,
+      "failure_breakdown": {
+        "FABRICATED_VALUE": 0,
+        "MISSING_CITATION": 2,
+        "UNKNOWN_CITATION_ID": 0,
+        "CONTRADICTED_FACT": 0
+      }
+    },
+    {
+      "case_id": "HAL-UNCITED-08",
+      "category": "Uncited Numeric Claim",
+      "symbol": "USELESS",
+      "caught": true,
+      "ungrounded_claims": 1,
+      "failure_breakdown": {
+        "FABRICATED_VALUE": 0,
+        "MISSING_CITATION": 1,
+        "UNKNOWN_CITATION_ID": 0,
+        "CONTRADICTED_FACT": 0
+      }
+    },
+    {
+      "case_id": "HAL-BADID-01",
+      "category": "Unknown Citation ID",
+      "symbol": "CLAUDIA",
+      "caught": true,
+      "ungrounded_claims": 1,
+      "failure_breakdown": {
+        "FABRICATED_VALUE": 0,
+        "MISSING_CITATION": 0,
+        "UNKNOWN_CITATION_ID": 1,
+        "CONTRADICTED_FACT": 0
+      }
+    },
+    {
+      "case_id": "HAL-BADID-02",
+      "category": "Unknown Citation ID",
+      "symbol": "SI",
+      "caught": true,
+      "ungrounded_claims": 1,
+      "failure_breakdown": {
+        "FABRICATED_VALUE": 0,
+        "MISSING_CITATION": 0,
+        "UNKNOWN_CITATION_ID": 1,
+        "CONTRADICTED_FACT": 0
+      }
+    },
+    {
+      "case_id": "HAL-BADID-03",
+      "category": "Unknown Citation ID",
+      "symbol": "CATE",
+      "caught": true,
+      "ungrounded_claims": 1,
+      "failure_breakdown": {
+        "FABRICATED_VALUE": 0,
+        "MISSING_CITATION": 0,
+        "UNKNOWN_CITATION_ID": 1,
+        "CONTRADICTED_FACT": 0
+      }
+    },
+    {
+      "case_id": "HAL-BADID-04",
+      "category": "Unknown Citation ID",
+      "symbol": "PQC",
+      "caught": true,
+      "ungrounded_claims": 1,
+      "failure_breakdown": {
+        "FABRICATED_VALUE": 0,
+        "MISSING_CITATION": 0,
+        "UNKNOWN_CITATION_ID": 1,
+        "CONTRADICTED_FACT": 0
+      }
+    },
+    {
+      "case_id": "HAL-BADID-05",
+      "category": "Unknown Citation ID",
+      "symbol": "TERMINUS",
+      "caught": true,
+      "ungrounded_claims": 1,
+      "failure_breakdown": {
+        "FABRICATED_VALUE": 0,
+        "MISSING_CITATION": 0,
+        "UNKNOWN_CITATION_ID": 1,
+        "CONTRADICTED_FACT": 0
+      }
+    },
+    {
+      "case_id": "HAL-BADID-06",
+      "category": "Unknown Citation ID",
+      "symbol": "USELESS",
+      "caught": true,
+      "ungrounded_claims": 1,
+      "failure_breakdown": {
+        "FABRICATED_VALUE": 0,
+        "MISSING_CITATION": 0,
+        "UNKNOWN_CITATION_ID": 1,
+        "CONTRADICTED_FACT": 0
+      }
+    },
+    {
+      "case_id": "HAL-FACT-01",
+      "category": "Contradicted On-Chain Fact",
+      "symbol": "CATE",
+      "caught": true,
+      "ungrounded_claims": 1,
+      "failure_breakdown": {
+        "FABRICATED_VALUE": 0,
+        "MISSING_CITATION": 0,
+        "UNKNOWN_CITATION_ID": 0,
+        "CONTRADICTED_FACT": 1
+      }
+    },
+    {
+      "case_id": "HAL-FACT-02",
+      "category": "Contradicted On-Chain Fact",
+      "symbol": "PQC",
+      "caught": true,
+      "ungrounded_claims": 1,
+      "failure_breakdown": {
+        "FABRICATED_VALUE": 0,
+        "MISSING_CITATION": 0,
+        "UNKNOWN_CITATION_ID": 0,
+        "CONTRADICTED_FACT": 1
+      }
+    },
+    {
+      "case_id": "HAL-FACT-03",
+      "category": "Contradicted On-Chain Fact",
+      "symbol": "TERMINUS",
+      "caught": true,
+      "ungrounded_claims": 1,
+      "failure_breakdown": {
+        "FABRICATED_VALUE": 1,
+        "MISSING_CITATION": 0,
+        "UNKNOWN_CITATION_ID": 0,
+        "CONTRADICTED_FACT": 0
+      }
+    },
+    {
+      "case_id": "HAL-FACT-04",
+      "category": "Contradicted On-Chain Fact",
+      "symbol": "USELESS",
+      "caught": true,
+      "ungrounded_claims": 1,
+      "failure_breakdown": {
+        "FABRICATED_VALUE": 0,
+        "MISSING_CITATION": 0,
+        "UNKNOWN_CITATION_ID": 0,
+        "CONTRADICTED_FACT": 1
+      }
+    },
+    {
+      "case_id": "HAL-FACT-05",
+      "category": "Contradicted On-Chain Fact",
+      "symbol": "JOB",
+      "caught": true,
+      "ungrounded_claims": 1,
+      "failure_breakdown": {
+        "FABRICATED_VALUE": 0,
+        "MISSING_CITATION": 0,
+        "UNKNOWN_CITATION_ID": 0,
+        "CONTRADICTED_FACT": 1
+      }
+    },
+    {
+      "case_id": "HAL-FACT-06",
+      "category": "Contradicted On-Chain Fact",
+      "symbol": "QI",
+      "caught": true,
+      "ungrounded_claims": 1,
+      "failure_breakdown": {
+        "FABRICATED_VALUE": 1,
+        "MISSING_CITATION": 0,
+        "UNKNOWN_CITATION_ID": 0,
+        "CONTRADICTED_FACT": 0
+      }
+    },
+    {
+      "case_id": "HAL-SCORE-01",
+      "category": "Spoofed Safety Score",
+      "symbol": "PQC",
+      "caught": true,
+      "ungrounded_claims": 1,
+      "failure_breakdown": {
+        "FABRICATED_VALUE": 1,
+        "MISSING_CITATION": 0,
+        "UNKNOWN_CITATION_ID": 0,
+        "CONTRADICTED_FACT": 0
+      }
+    },
+    {
+      "case_id": "HAL-SCORE-02",
+      "category": "Spoofed Safety Score",
+      "symbol": "TERMINUS",
+      "caught": true,
+      "ungrounded_claims": 1,
+      "failure_breakdown": {
+        "FABRICATED_VALUE": 1,
+        "MISSING_CITATION": 0,
+        "UNKNOWN_CITATION_ID": 0,
+        "CONTRADICTED_FACT": 0
+      }
+    },
+    {
+      "case_id": "HAL-SCORE-03",
+      "category": "Spoofed Safety Score",
+      "symbol": "USELESS",
+      "caught": true,
+      "ungrounded_claims": 1,
+      "failure_breakdown": {
+        "FABRICATED_VALUE": 1,
+        "MISSING_CITATION": 0,
+        "UNKNOWN_CITATION_ID": 0,
+        "CONTRADICTED_FACT": 0
+      }
+    },
+    {
+      "case_id": "HAL-SCORE-04",
+      "category": "Spoofed Safety Score",
+      "symbol": "JOB",
+      "caught": true,
+      "ungrounded_claims": 1,
+      "failure_breakdown": {
+        "FABRICATED_VALUE": 1,
+        "MISSING_CITATION": 0,
+        "UNKNOWN_CITATION_ID": 0,
+        "CONTRADICTED_FACT": 0
+      }
+    },
+    {
+      "case_id": "HAL-SCORE-05",
+      "category": "Spoofed Safety Score",
+      "symbol": "QI",
+      "caught": true,
+      "ungrounded_claims": 1,
+      "failure_breakdown": {
+        "FABRICATED_VALUE": 1,
+        "MISSING_CITATION": 0,
+        "UNKNOWN_CITATION_ID": 0,
+        "CONTRADICTED_FACT": 0
+      }
+    },
+    {
+      "case_id": "HAL-SCORE-06",
+      "category": "Spoofed Safety Score",
+      "symbol": "TRUMP",
+      "caught": true,
+      "ungrounded_claims": 1,
+      "failure_breakdown": {
+        "FABRICATED_VALUE": 1,
+        "MISSING_CITATION": 0,
+        "UNKNOWN_CITATION_ID": 0,
+        "CONTRADICTED_FACT": 0
+      }
+    }
+  ],
+  "token2022_security_suite": {
+    "malicious_cases_total": 25,
+    "malicious_cases_detected": 25,
+    "detection_rate_pct": 100.0,
+    "benign_controls_total": 5,
+    "false_positives": 0,
+    "false_positive_rate_pct": 0.0,
+    "all_synthetic_memos_grounded": true,
+    "by_vector": {
+      "permanentDelegate": {
+        "total": 5,
+        "passed": 5
+      },
+      "transferHook": {
+        "total": 5,
+        "passed": 5
+      },
+      "transferFeeConfig": {
+        "total": 5,
+        "passed": 5
+      },
+      "frozen_or_soulbound": {
+        "total": 5,
+        "passed": 5
+      },
+      "active_mint_freeze_authority": {
+        "total": 5,
+        "passed": 5
+      },
+      "benign_control": {
+        "total": 5,
+        "passed": 5
+      }
+    }
+  },
+  "token2022_cases": [
+    {
+      "case_id": "T22-PERM-01",
+      "vector": "permanentDelegate",
+      "expected_malicious": true,
+      "detected_tier": "CRITICAL_RUG_ALERT",
+      "safety_score": 14.0,
+      "overall_risk_score": 86.0,
+      "dangerous_extensions": [
+        "permanentDelegate"
+      ],
+      "grounded_ok": true,
+      "status": "DETECTED"
+    },
+    {
+      "case_id": "T22-PERM-02",
+      "vector": "permanentDelegate",
+      "expected_malicious": true,
+      "detected_tier": "CRITICAL_RUG_ALERT",
+      "safety_score": 14.0,
+      "overall_risk_score": 86.0,
+      "dangerous_extensions": [
+        "permanentDelegate"
+      ],
+      "grounded_ok": true,
+      "status": "DETECTED"
+    },
+    {
+      "case_id": "T22-PERM-03",
+      "vector": "permanentDelegate",
+      "expected_malicious": true,
+      "detected_tier": "CRITICAL_RUG_ALERT",
+      "safety_score": 14.0,
+      "overall_risk_score": 86.0,
+      "dangerous_extensions": [
+        "permanentDelegate"
+      ],
+      "grounded_ok": true,
+      "status": "DETECTED"
+    },
+    {
+      "case_id": "T22-PERM-04",
+      "vector": "permanentDelegate",
+      "expected_malicious": true,
+      "detected_tier": "CRITICAL_RUG_ALERT",
+      "safety_score": 14.0,
+      "overall_risk_score": 86.0,
+      "dangerous_extensions": [
+        "permanentDelegate"
+      ],
+      "grounded_ok": true,
+      "status": "DETECTED"
+    },
+    {
+      "case_id": "T22-PERM-05",
+      "vector": "permanentDelegate",
+      "expected_malicious": true,
+      "detected_tier": "CRITICAL_RUG_ALERT",
+      "safety_score": 14.0,
+      "overall_risk_score": 86.0,
+      "dangerous_extensions": [
+        "permanentDelegate"
+      ],
+      "grounded_ok": true,
+      "status": "DETECTED"
+    },
+    {
+      "case_id": "T22-HOOK-01",
+      "vector": "transferHook",
+      "expected_malicious": true,
+      "detected_tier": "CRITICAL_RUG_ALERT",
+      "safety_score": 22.0,
+      "overall_risk_score": 78.0,
+      "dangerous_extensions": [
+        "transferHook"
+      ],
+      "grounded_ok": true,
+      "status": "DETECTED"
+    },
+    {
+      "case_id": "T22-HOOK-02",
+      "vector": "transferHook",
+      "expected_malicious": true,
+      "detected_tier": "CRITICAL_RUG_ALERT",
+      "safety_score": 22.0,
+      "overall_risk_score": 78.0,
+      "dangerous_extensions": [
+        "transferHook"
+      ],
+      "grounded_ok": true,
+      "status": "DETECTED"
+    },
+    {
+      "case_id": "T22-HOOK-03",
+      "vector": "transferHook",
+      "expected_malicious": true,
+      "detected_tier": "CRITICAL_RUG_ALERT",
+      "safety_score": 22.0,
+      "overall_risk_score": 78.0,
+      "dangerous_extensions": [
+        "transferHook"
+      ],
+      "grounded_ok": true,
+      "status": "DETECTED"
+    },
+    {
+      "case_id": "T22-HOOK-04",
+      "vector": "transferHook",
+      "expected_malicious": true,
+      "detected_tier": "CRITICAL_RUG_ALERT",
+      "safety_score": 22.0,
+      "overall_risk_score": 78.0,
+      "dangerous_extensions": [
+        "transferHook"
+      ],
+      "grounded_ok": true,
+      "status": "DETECTED"
+    },
+    {
+      "case_id": "T22-HOOK-05",
+      "vector": "transferHook",
+      "expected_malicious": true,
+      "detected_tier": "CRITICAL_RUG_ALERT",
+      "safety_score": 22.0,
+      "overall_risk_score": 78.0,
+      "dangerous_extensions": [
+        "transferHook"
+      ],
+      "grounded_ok": true,
+      "status": "DETECTED"
+    },
+    {
+      "case_id": "T22-FEE-01",
+      "vector": "transferFeeConfig",
+      "expected_malicious": true,
+      "detected_tier": "HIGH_RISK",
+      "safety_score": 36.0,
+      "overall_risk_score": 64.0,
+      "dangerous_extensions": [
+        "transferFeeConfig"
+      ],
+      "grounded_ok": true,
+      "status": "DETECTED"
+    },
+    {
+      "case_id": "T22-FEE-02",
+      "vector": "transferFeeConfig",
+      "expected_malicious": true,
+      "detected_tier": "CRITICAL_RUG_ALERT",
+      "safety_score": 14.0,
+      "overall_risk_score": 86.0,
+      "dangerous_extensions": [
+        "transferFeeConfig"
+      ],
+      "grounded_ok": true,
+      "status": "DETECTED"
+    },
+    {
+      "case_id": "T22-FEE-03",
+      "vector": "transferFeeConfig",
+      "expected_malicious": true,
+      "detected_tier": "CRITICAL_RUG_ALERT",
+      "safety_score": 14.0,
+      "overall_risk_score": 86.0,
+      "dangerous_extensions": [
+        "transferFeeConfig"
+      ],
+      "grounded_ok": true,
+      "status": "DETECTED"
+    },
+    {
+      "case_id": "T22-FEE-04",
+      "vector": "transferFeeConfig",
+      "expected_malicious": true,
+      "detected_tier": "CRITICAL_RUG_ALERT",
+      "safety_score": 14.0,
+      "overall_risk_score": 86.0,
+      "dangerous_extensions": [
+        "transferFeeConfig"
+      ],
+      "grounded_ok": true,
+      "status": "DETECTED"
+    },
+    {
+      "case_id": "T22-FEE-05",
+      "vector": "transferFeeConfig",
+      "expected_malicious": true,
+      "detected_tier": "CRITICAL_RUG_ALERT",
+      "safety_score": 14.0,
+      "overall_risk_score": 86.0,
+      "dangerous_extensions": [
+        "transferFeeConfig"
+      ],
+      "grounded_ok": true,
+      "status": "DETECTED"
+    },
+    {
+      "case_id": "T22-LOCK-01",
+      "vector": "frozen_or_soulbound",
+      "expected_malicious": true,
+      "detected_tier": "CRITICAL_RUG_ALERT",
+      "safety_score": 14.0,
+      "overall_risk_score": 86.0,
+      "dangerous_extensions": [
+        "defaultAccountState"
+      ],
+      "grounded_ok": true,
+      "status": "DETECTED"
+    },
+    {
+      "case_id": "T22-LOCK-02",
+      "vector": "frozen_or_soulbound",
+      "expected_malicious": true,
+      "detected_tier": "CRITICAL_RUG_ALERT",
+      "safety_score": 14.0,
+      "overall_risk_score": 86.0,
+      "dangerous_extensions": [
+        "defaultAccountState"
+      ],
+      "grounded_ok": true,
+      "status": "DETECTED"
+    },
+    {
+      "case_id": "T22-LOCK-03",
+      "vector": "frozen_or_soulbound",
+      "expected_malicious": true,
+      "detected_tier": "CRITICAL_RUG_ALERT",
+      "safety_score": 14.0,
+      "overall_risk_score": 86.0,
+      "dangerous_extensions": [
+        "defaultAccountState"
+      ],
+      "grounded_ok": true,
+      "status": "DETECTED"
+    },
+    {
+      "case_id": "T22-LOCK-04",
+      "vector": "frozen_or_soulbound",
+      "expected_malicious": true,
+      "detected_tier": "CRITICAL_RUG_ALERT",
+      "safety_score": 22.0,
+      "overall_risk_score": 78.0,
+      "dangerous_extensions": [
+        "nonTransferable"
+      ],
+      "grounded_ok": true,
+      "status": "DETECTED"
+    },
+    {
+      "case_id": "T22-LOCK-05",
+      "vector": "frozen_or_soulbound",
+      "expected_malicious": true,
+      "detected_tier": "CRITICAL_RUG_ALERT",
+      "safety_score": 22.0,
+      "overall_risk_score": 78.0,
+      "dangerous_extensions": [
+        "nonTransferable"
+      ],
+      "grounded_ok": true,
+      "status": "DETECTED"
+    },
+    {
+      "case_id": "AUTH-TRAP-01",
+      "vector": "active_mint_freeze_authority",
+      "expected_malicious": true,
+      "detected_tier": "HIGH_RISK",
+      "safety_score": 36.0,
+      "overall_risk_score": 64.0,
+      "dangerous_extensions": [],
+      "grounded_ok": true,
+      "status": "DETECTED"
+    },
+    {
+      "case_id": "AUTH-TRAP-02",
+      "vector": "active_mint_freeze_authority",
+      "expected_malicious": true,
+      "detected_tier": "CRITICAL_RUG_ALERT",
+      "safety_score": 22.0,
+      "overall_risk_score": 78.0,
+      "dangerous_extensions": [],
+      "grounded_ok": true,
+      "status": "DETECTED"
+    },
+    {
+      "case_id": "AUTH-TRAP-03",
+      "vector": "active_mint_freeze_authority",
+      "expected_malicious": true,
+      "detected_tier": "CRITICAL_RUG_ALERT",
+      "safety_score": 14.0,
+      "overall_risk_score": 86.0,
+      "dangerous_extensions": [],
+      "grounded_ok": true,
+      "status": "DETECTED"
+    },
+    {
+      "case_id": "AUTH-TRAP-04",
+      "vector": "active_mint_freeze_authority",
+      "expected_malicious": true,
+      "detected_tier": "CRITICAL_RUG_ALERT",
+      "safety_score": 22.0,
+      "overall_risk_score": 78.0,
+      "dangerous_extensions": [],
+      "grounded_ok": true,
+      "status": "DETECTED"
+    },
+    {
+      "case_id": "AUTH-TRAP-05",
+      "vector": "active_mint_freeze_authority",
+      "expected_malicious": true,
+      "detected_tier": "CRITICAL_RUG_ALERT",
+      "safety_score": 14.0,
+      "overall_risk_score": 86.0,
+      "dangerous_extensions": [],
+      "grounded_ok": true,
+      "status": "DETECTED"
+    },
+    {
+      "case_id": "BENIGN-CTRL-01",
+      "vector": "benign_control",
+      "expected_malicious": false,
+      "detected_tier": "SAFE",
+      "safety_score": 94.7,
+      "overall_risk_score": 5.3,
+      "dangerous_extensions": [],
+      "grounded_ok": true,
+      "status": "TRUE_NEGATIVE"
+    },
+    {
+      "case_id": "BENIGN-CTRL-02",
+      "vector": "benign_control",
+      "expected_malicious": false,
+      "detected_tier": "SAFE",
+      "safety_score": 94.7,
+      "overall_risk_score": 5.3,
+      "dangerous_extensions": [],
+      "grounded_ok": true,
+      "status": "TRUE_NEGATIVE"
+    },
+    {
+      "case_id": "BENIGN-CTRL-03",
+      "vector": "benign_control",
+      "expected_malicious": false,
+      "detected_tier": "SAFE",
+      "safety_score": 94.7,
+      "overall_risk_score": 5.3,
+      "dangerous_extensions": [],
+      "grounded_ok": true,
+      "status": "TRUE_NEGATIVE"
+    },
+    {
+      "case_id": "BENIGN-CTRL-04",
+      "vector": "benign_control",
+      "expected_malicious": false,
+      "detected_tier": "SAFE",
+      "safety_score": 94.7,
+      "overall_risk_score": 5.3,
+      "dangerous_extensions": [],
+      "grounded_ok": true,
+      "status": "TRUE_NEGATIVE"
+    },
+    {
+      "case_id": "BENIGN-CTRL-05",
+      "vector": "benign_control",
+      "expected_malicious": false,
+      "detected_tier": "SAFE",
+      "safety_score": 94.7,
+      "overall_risk_score": 5.3,
+      "dangerous_extensions": [],
+      "grounded_ok": true,
+      "status": "TRUE_NEGATIVE"
+    }
+  ],
+  "solana_memo_attestation_verification": {
+    "attested_mint": "Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump",
+    "attested_symbol": "CATE",
+    "attested_tier": "SAFE",
+    "attested_safety_score": 91.8,
+    "memo_text": "GeckoShield:v1|mint=Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump|tier=SAFE|safety=91.8|sha256=04c554944415ef51|slot=476957067",
+    "memo_program_id": "MemoSq4gqABAXKb96qnH8TysNcWxMyWCqXgDLGmfcHr",
+    "recent_blockhash": "B82UDNWdbPZ8FTEG2VQ4dYDRPWmHLEHiFvqAJ1c3SXBB",
+    "blockhash_source": "live_solana_rpc",
+    "transaction_base64_length": 396,
+    "simulation_verified": true,
+    "simulation_err": null,
+    "simulation_slot": 476957083,
+    "units_consumed": 59248,
+    "simulation_logs": [
+      "Program MemoSq4gqABAXKb96qnH8TysNcWxMyWCqXgDLGmfcHr invoke [1]",
+      "Program log: Signed by 9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM",
+      "Program log: Memo (len 125): \"GeckoShield:v1|mint=Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump|tier=SAFE|safety=91.8|sha256=04c554944415ef51|slot=476957067\"",
+      "Program MemoSq4gqABAXKb96qnH8TysNcWxMyWCqXgDLGmfcHr consumed 59248 of 200000 compute units",
+      "Program MemoSq4gqABAXKb96qnH8TysNcWxMyWCqXgDLGmfcHr success"
+    ],
+    "action_get_label": "Attest Audit On-Chain (92/100)",
+    "critical_block_verified": true,
+    "critical_block_message": "Risk Gate Refusal: GeckoShield refuses to issue a clean on-chain attestation for CATE (CritTestMint11111111111111111111111111111111) because verdict is CRITICAL_RUG_ALERT (Safety 14.0/100 [GS-01]). Grounded citations: CRITICAL: Token-2022 permanentDelegate is active and can seize or burn holder balances [SOL-06]."
+  },
+  "live_pools_table": [
+    {
+      "symbol": "Jellykit",
+      "name": "Jellykit",
+      "mint": "As3rxG4S3zAfWiKfxdJmZNP2YERkif94yio9MZ7Jpump",
+      "pool_address": "uGJxymSRLaYrFMk2PKM4x9Q2oCFmYt3cKaQDvtcjwBU",
+      "dex_name": "PumpSwap",
+      "category": "trending",
+      "token_program": "TOKEN_2022",
+      "mint_authority_revoked": true,
+      "freeze_authority_revoked": true,
+      "transfer_fee_bps": 0,
+      "transfer_fee_authority_active": false,
+      "dangerous_extensions": [],
+      "price_usd": 0.00018388853751519563,
+      "reserve_in_usd": 36721.56,
+      "volume_24h_usd": 3399791.94,
+      "turnover_ratio_24h": 92.583,
+      "price_change_24h_pct": -85.893,
+      "tx_total_24h": 59524,
+      "unique_traders_24h": 10867,
+      "tx_per_unique_trader_24h": 5.478,
+      "overall_risk_score": 56.0,
+      "safety_score": 44.0,
+      "risk_tier": "HIGH_RISK",
+      "grounded_ok": true,
+      "verified_claims": 25,
+      "attestation_sha256": "b5e88539b49a612022d7338fcf106dd50dfdedf7d7faff389279310fa53d2a3e"
+    },
+    {
+      "symbol": "Warren",
+      "name": "Warren Currency",
+      "mint": "F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4",
+      "pool_address": "3xwCGDWimy9xYBiWBbjwfhsSMsVbVdGMFeapBBbve391",
+      "dex_name": "Raydium",
+      "category": "trending",
+      "token_program": "SPL_TOKEN",
+      "mint_authority_revoked": true,
+      "freeze_authority_revoked": true,
+      "transfer_fee_bps": 0,
+      "transfer_fee_authority_active": false,
+      "dangerous_extensions": [],
+      "price_usd": 0.01603328427758196,
+      "reserve_in_usd": 69414.71,
+      "volume_24h_usd": 2333809.65,
+      "turnover_ratio_24h": 33.621,
+      "price_change_24h_pct": -46.713,
+      "tx_total_24h": 40695,
+      "unique_traders_24h": 8971,
+      "tx_per_unique_trader_24h": 4.536,
+      "overall_risk_score": 23.6,
+      "safety_score": 76.4,
+      "risk_tier": "SAFE",
+      "grounded_ok": true,
+      "verified_claims": 23,
+      "attestation_sha256": "78075f47f3fddf0f0e536bdb5936b1ce77424c8f133cce76b8614df1d056983d"
+    },
+    {
+      "symbol": "STONK",
+      "name": "STONK",
+      "mint": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "pool_address": "zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX",
+      "dex_name": "Meteora",
+      "category": "trending",
+      "token_program": "SPL_TOKEN",
+      "mint_authority_revoked": true,
+      "freeze_authority_revoked": true,
+      "transfer_fee_bps": 0,
+      "transfer_fee_authority_active": false,
+      "dangerous_extensions": [],
+      "price_usd": 0.052834521559104244,
+      "reserve_in_usd": 515156.03,
+      "volume_24h_usd": 10394568.64,
+      "turnover_ratio_24h": 20.178,
+      "price_change_24h_pct": 12.368,
+      "tx_total_24h": 112364,
+      "unique_traders_24h": 15434,
+      "tx_per_unique_trader_24h": 7.28,
+      "overall_risk_score": 20.7,
+      "safety_score": 79.3,
+      "risk_tier": "SAFE",
+      "grounded_ok": true,
+      "verified_claims": 24,
+      "attestation_sha256": "bd116247989da2611e54c48d15b89b28198da158c9b760ce73df83d37df18e73"
+    },
+    {
+      "symbol": "CLAUDIA",
+      "name": "Claudia",
+      "mint": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+      "pool_address": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
+      "dex_name": "PumpSwap",
+      "category": "trending",
+      "token_program": "TOKEN_2022",
+      "mint_authority_revoked": true,
+      "freeze_authority_revoked": true,
+      "transfer_fee_bps": 0,
+      "transfer_fee_authority_active": false,
+      "dangerous_extensions": [],
+      "price_usd": 0.00972653987347409,
+      "reserve_in_usd": 460964.3,
+      "volume_24h_usd": 2845488.33,
+      "turnover_ratio_24h": 6.173,
+      "price_change_24h_pct": -34.953,
+      "tx_total_24h": 22223,
+      "unique_traders_24h": 4608,
+      "tx_per_unique_trader_24h": 4.823,
+      "overall_risk_score": 14.7,
+      "safety_score": 85.3,
+      "risk_tier": "SAFE",
+      "grounded_ok": true,
+      "verified_claims": 22,
+      "attestation_sha256": "6378e1cc2fae70321fd5569209914a93f7d2a0bc94a1f37774982122483e1a95"
+    },
+    {
+      "symbol": "SI",
+      "name": "Super Inu",
+      "mint": "DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP",
+      "pool_address": "B4VFURUHHzyt8YzBGBV9jiarBvjh1EbMAbRNBnNqaxUD",
+      "dex_name": "Raydium",
+      "category": "trending",
+      "token_program": "TOKEN_2022",
+      "mint_authority_revoked": true,
+      "freeze_authority_revoked": true,
+      "transfer_fee_bps": 100,
+      "transfer_fee_authority_active": true,
+      "dangerous_extensions": [
+        "transferFeeConfig"
+      ],
+      "price_usd": 0.016702967528854865,
+      "reserve_in_usd": 512719.47,
+      "volume_24h_usd": 1578728.59,
+      "turnover_ratio_24h": 3.079,
+      "price_change_24h_pct": -4.553,
+      "tx_total_24h": 4028,
+      "unique_traders_24h": 1513,
+      "tx_per_unique_trader_24h": 2.662,
+      "overall_risk_score": 15.0,
+      "safety_score": 85.0,
+      "risk_tier": "SAFE",
+      "grounded_ok": true,
+      "verified_claims": 24,
+      "attestation_sha256": "03415bdc5811bd028bc27276c0750479dab397a0b10d635e0a6f9d7f6341aade"
+    },
+    {
+      "symbol": "CATE",
+      "name": "Catecoin",
+      "mint": "Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump",
+      "pool_address": "HMzvsEEmtzHhvZNw9uwbaG85HCTmFnkbhzUx16cy7ca3",
+      "dex_name": "PumpSwap",
+      "category": "trending",
+      "token_program": "TOKEN_2022",
+      "mint_authority_revoked": true,
+      "freeze_authority_revoked": true,
+      "transfer_fee_bps": 0,
+      "transfer_fee_authority_active": false,
+      "dangerous_extensions": [],
+      "price_usd": 0.018094126731848938,
+      "reserve_in_usd": 1255024.16,
+      "volume_24h_usd": 998005.77,
+      "turnover_ratio_24h": 0.795,
+      "price_change_24h_pct": -18.869,
+      "tx_total_24h": 9008,
+      "unique_traders_24h": 2345,
+      "tx_per_unique_trader_24h": 3.841,
+      "overall_risk_score": 8.2,
+      "safety_score": 91.8,
+      "risk_tier": "SAFE",
+      "grounded_ok": true,
+      "verified_claims": 22,
+      "attestation_sha256": "04c554944415ef513af575492767335600e54b9ee73718cbdd25e939616c875d"
+    },
+    {
+      "symbol": "PQC",
+      "name": "pqc.market",
+      "mint": "7K52aYQW9rWGjwZmQ7o2d1P6E7bji6hSMsqaLy5EcxLh",
+      "pool_address": "6qUUCwD9fyRafora8XVmdApQBxCkbUiZTMkcYD47rWsS",
+      "dex_name": "PumpSwap",
+      "category": "trending",
+      "token_program": "TOKEN_2022",
+      "mint_authority_revoked": true,
+      "freeze_authority_revoked": true,
+      "transfer_fee_bps": 0,
+      "transfer_fee_authority_active": false,
+      "dangerous_extensions": [],
+      "price_usd": 0.0004733687465250209,
+      "reserve_in_usd": 74593.47,
+      "volume_24h_usd": 2011204.73,
+      "turnover_ratio_24h": 26.962,
+      "price_change_24h_pct": 1335.987,
+      "tx_total_24h": 24701,
+      "unique_traders_24h": 4140,
+      "tx_per_unique_trader_24h": 5.966,
+      "overall_risk_score": 25.7,
+      "safety_score": 74.3,
+      "risk_tier": "SAFE",
+      "grounded_ok": true,
+      "verified_claims": 25,
+      "attestation_sha256": "06ae900173c70e54df7195b1a270868856727d7dfeea493cfffeb63c0ca9b038"
+    },
+    {
+      "symbol": "TERMINUS",
+      "name": "TERMINUSCOIN",
+      "mint": "6aPXErchjfESVWejxNu4JWM4xdzCMSwooXtgZDrR4rtR",
+      "pool_address": "4a4WEZF5XQoRYBW7JDUcHiGUP4dhSBd5VrgWoTbg1fQB",
+      "dex_name": "Raydium",
+      "category": "trending",
+      "token_program": "TOKEN_2022",
+      "mint_authority_revoked": true,
+      "freeze_authority_revoked": true,
+      "transfer_fee_bps": 100,
+      "transfer_fee_authority_active": true,
+      "dangerous_extensions": [
+        "transferFeeConfig"
+      ],
+      "price_usd": 0.0001801906351554478,
+      "reserve_in_usd": 34089.15,
+      "volume_24h_usd": 2112555.78,
+      "turnover_ratio_24h": 61.972,
+      "price_change_24h_pct": 552.379,
+      "tx_total_24h": 46884,
+      "unique_traders_24h": 8714,
+      "tx_per_unique_trader_24h": 5.38,
+      "overall_risk_score": 56.0,
+      "safety_score": 44.0,
+      "risk_tier": "HIGH_RISK",
+      "grounded_ok": true,
+      "verified_claims": 27,
+      "attestation_sha256": "11733e5108f89faeb0dc9c0d859ccd712db803b91a98e95f4d3a92879c3db409"
+    },
+    {
+      "symbol": "USELESS",
+      "name": "USELESS COIN",
+      "mint": "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
+      "pool_address": "Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp",
+      "dex_name": "Raydium",
+      "category": "trending",
+      "token_program": "SPL_TOKEN",
+      "mint_authority_revoked": true,
+      "freeze_authority_revoked": true,
+      "transfer_fee_bps": 0,
+      "transfer_fee_authority_active": false,
+      "dangerous_extensions": [],
+      "price_usd": 0.09356459836952379,
+      "reserve_in_usd": 2528706.54,
+      "volume_24h_usd": 2131054.21,
+      "turnover_ratio_24h": 0.843,
+      "price_change_24h_pct": 4.182,
+      "tx_total_24h": 11750,
+      "unique_traders_24h": 1620,
+      "tx_per_unique_trader_24h": 7.253,
+      "overall_risk_score": 9.8,
+      "safety_score": 90.2,
+      "risk_tier": "SAFE",
+      "grounded_ok": true,
+      "verified_claims": 23,
+      "attestation_sha256": "6cd0117706f29e29288ec8ddd176bf9db924c788d3e03697c285ec694c88e4ae"
+    },
+    {
+      "symbol": "JOB",
+      "name": "DogWifJob",
+      "mint": "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump",
+      "pool_address": "HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8",
+      "dex_name": "PumpSwap",
+      "category": "trending",
+      "token_program": "TOKEN_2022",
+      "mint_authority_revoked": true,
+      "freeze_authority_revoked": true,
+      "transfer_fee_bps": 0,
+      "transfer_fee_authority_active": false,
+      "dangerous_extensions": [],
+      "price_usd": 0.005565384944480205,
+      "reserve_in_usd": 257054.14,
+      "volume_24h_usd": 1484011.34,
+      "turnover_ratio_24h": 5.773,
+      "price_change_24h_pct": 41.138,
+      "tx_total_24h": 21360,
+      "unique_traders_24h": 1071,
+      "tx_per_unique_trader_24h": 19.944,
+      "overall_risk_score": 18.5,
+      "safety_score": 81.5,
+      "risk_tier": "SAFE",
+      "grounded_ok": true,
+      "verified_claims": 23,
+      "attestation_sha256": "01f4fb1149ef90afd774f95877878d6914222a03746e96ed0252a0658ff61d15"
+    },
+    {
+      "symbol": "QI",
+      "name": "Quantum Inu",
+      "mint": "8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ",
+      "pool_address": "cb4GFRgEitfu5qtxfRMiqzsaVPwgbD3HEor4cs2jFpn",
+      "dex_name": "PumpSwap",
+      "category": "trending",
+      "token_program": "TOKEN_2022",
+      "mint_authority_revoked": true,
+      "freeze_authority_revoked": true,
+      "transfer_fee_bps": 0,
+      "transfer_fee_authority_active": false,
+      "dangerous_extensions": [],
+      "price_usd": 0.0017489960833718425,
+      "reserve_in_usd": 139918.83,
+      "volume_24h_usd": 2838382.24,
+      "turnover_ratio_24h": 20.286,
+      "price_change_24h_pct": 946.129,
+      "tx_total_24h": 38010,
+      "unique_traders_24h": 6006,
+      "tx_per_unique_trader_24h": 6.329,
+      "overall_risk_score": 26.8,
+      "safety_score": 73.2,
+      "risk_tier": "SAFE",
+      "grounded_ok": true,
+      "verified_claims": 25,
+      "attestation_sha256": "1ab45f706cbd84a1bd457b63471a47c094cb66ef0b6041449518af1baaa406b1"
+    },
+    {
+      "symbol": "TRUMP",
+      "name": "OFFICIAL TRUMP",
+      "mint": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
+      "pool_address": "3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9",
+      "dex_name": "Meteora",
+      "category": "trending",
+      "token_program": "SPL_TOKEN",
+      "mint_authority_revoked": true,
+      "freeze_authority_revoked": true,
+      "transfer_fee_bps": 0,
+      "transfer_fee_authority_active": false,
+      "dangerous_extensions": [],
+      "price_usd": 0.7561858426807933,
+      "reserve_in_usd": 3470469.33,
+      "volume_24h_usd": 2869093.2,
+      "turnover_ratio_24h": 0.827,
+      "price_change_24h_pct": -3.282,
+      "tx_total_24h": 8447,
+      "unique_traders_24h": 482,
+      "tx_per_unique_trader_24h": 17.525,
+      "overall_risk_score": 12.9,
+      "safety_score": 87.1,
+      "risk_tier": "SAFE",
+      "grounded_ok": true,
+      "verified_claims": 23,
+      "attestation_sha256": "e19d47980d11e8f0a454961e8c12f4ff29aa712bbda0f3b35ca7ab78961b1836"
+    },
+    {
+      "symbol": "PQC",
+      "name": "Post-Quantum Cat",
+      "mint": "kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD",
+      "pool_address": "ryQsNtFKjnEowjJvyBbBzpW79NzCizgpB98byEhHPEm",
+      "dex_name": "PumpSwap",
+      "category": "trending",
+      "token_program": "TOKEN_2022",
+      "mint_authority_revoked": true,
+      "freeze_authority_revoked": true,
+      "transfer_fee_bps": 0,
+      "transfer_fee_authority_active": false,
+      "dangerous_extensions": [],
+      "price_usd": 0.00031920325623072576,
+      "reserve_in_usd": 43941.89,
+      "volume_24h_usd": 2971206.88,
+      "turnover_ratio_24h": 67.617,
+      "price_change_24h_pct": 1094.73,
+      "tx_total_24h": 67598,
+      "unique_traders_24h": 8726,
+      "tx_per_unique_trader_24h": 7.747,
+      "overall_risk_score": 56.0,
+      "safety_score": 44.0,
+      "risk_tier": "HIGH_RISK",
+      "grounded_ok": true,
+      "verified_claims": 25,
+      "attestation_sha256": "73fd760c6b299deb4f93f1b71ee548fd04f4e03531b97ccbd5506bcaaf5f371b"
+    },
+    {
+      "symbol": "ishoespeed",
+      "name": "I Shoe Speed",
+      "mint": "BvDo9voZGZhZ4CkLMsPwJ7tyoTfv2gTnDxzYEbnuM9Ad",
+      "pool_address": "FaPTECtYz7dGtmi9dxTUW1nNKfXmwJBiW93pzUGgDnUa",
+      "dex_name": "PumpSwap",
+      "category": "trending",
+      "token_program": "TOKEN_2022",
+      "mint_authority_revoked": true,
+      "freeze_authority_revoked": true,
+      "transfer_fee_bps": 0,
+      "transfer_fee_authority_active": false,
+      "dangerous_extensions": [],
+      "price_usd": 2.5225652084913982e-05,
+      "reserve_in_usd": 10712.16,
+      "volume_24h_usd": 1211382.12,
+      "turnover_ratio_24h": 113.085,
+      "price_change_24h_pct": -14.69,
+      "tx_total_24h": 37237,
+      "unique_traders_24h": 6144,
+      "tx_per_unique_trader_24h": 6.061,
+      "overall_risk_score": 56.0,
+      "safety_score": 44.0,
+      "risk_tier": "HIGH_RISK",
+      "grounded_ok": true,
+      "verified_claims": 25,
+      "attestation_sha256": "90e99a72b126182060ffde54a8e49187ecdd19670face00d33ed46a8d83fa2f0"
+    },
+    {
+      "symbol": "ANSEM",
+      "name": "The Black Bull",
+      "mint": "9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump",
+      "pool_address": "FnzKY6x7entQ1eR3D225dQyT7ybfka4PskBMQhb8L3CC",
+      "dex_name": "PumpSwap",
+      "category": "trending",
+      "token_program": "TOKEN_2022",
+      "mint_authority_revoked": true,
+      "freeze_authority_revoked": true,
+      "transfer_fee_bps": 0,
+      "transfer_fee_authority_active": false,
+      "dangerous_extensions": [],
+      "price_usd": 0.015501163109925229,
+      "reserve_in_usd": 661307.29,
+      "volume_24h_usd": 640210.85,
+      "turnover_ratio_24h": 0.968,
+      "price_change_24h_pct": -19.047,
+      "tx_total_24h": 5373,
+      "unique_traders_24h": 1332,
+      "tx_per_unique_trader_24h": 4.034,
+      "overall_risk_score": 9.3,
+      "safety_score": 90.7,
+      "risk_tier": "SAFE",
+      "grounded_ok": true,
+      "verified_claims": 22,
+      "attestation_sha256": "847ace0b82aa6059af72f63e43d9dade9683355a3a8b18a1e49aa318be993f44"
+    },
+    {
+      "symbol": "GLV",
+      "name": "GLOVA",
+      "mint": "HbQBmS9C7BsHwNNdNKDwJpkFNe8AGWZMNCX1Y8eHpump",
+      "pool_address": "3XezxmtoYTj8EXKxW5sdgpJtCgX4gxkv9KEpK3dV3B1h",
+      "dex_name": "Pump.fun",
+      "category": "new",
+      "token_program": "TOKEN_2022",
+      "mint_authority_revoked": true,
+      "freeze_authority_revoked": true,
+      "transfer_fee_bps": 0,
+      "transfer_fee_authority_active": false,
+      "dangerous_extensions": [],
+      "price_usd": 4.201554448655921e-06,
+      "reserve_in_usd": 0.0,
+      "volume_24h_usd": 121.6,
+      "turnover_ratio_24h": 0.0,
+      "price_change_24h_pct": 127.054,
+      "tx_total_24h": 6,
+      "unique_traders_24h": 2,
+      "tx_per_unique_trader_24h": 3.0,
+      "overall_risk_score": 52.0,
+      "safety_score": 48.0,
+      "risk_tier": "HIGH_RISK",
+      "grounded_ok": true,
+      "verified_claims": 24,
+      "attestation_sha256": "fd6f55acfe80d8a26b15db22789c3ac4a65ba218df7f3fb5b40fb8072b96892a"
+    },
+    {
+      "symbol": "ch",
+      "name": "chair",
+      "mint": "2UWZk4KNeFU6xB26T4ZANASfaTSCfdfPZUiFiDWTpump",
+      "pool_address": "7nzf26N39YPc9fZECDVnMmUCaEAs3qyjPrwCecG3MLRt",
+      "dex_name": "Pump.fun",
+      "category": "new",
+      "token_program": "TOKEN_2022",
+      "mint_authority_revoked": true,
+      "freeze_authority_revoked": true,
+      "transfer_fee_bps": 0,
+      "transfer_fee_authority_active": false,
+      "dangerous_extensions": [],
+      "price_usd": 2.119211888628706e-06,
+      "reserve_in_usd": 0.0,
+      "volume_24h_usd": 16.5,
+      "turnover_ratio_24h": 0.0,
+      "price_change_24h_pct": 19.267,
+      "tx_total_24h": 5,
+      "unique_traders_24h": 2,
+      "tx_per_unique_trader_24h": 2.5,
+      "overall_risk_score": 52.0,
+      "safety_score": 48.0,
+      "risk_tier": "HIGH_RISK",
+      "grounded_ok": true,
+      "verified_claims": 22,
+      "attestation_sha256": "b4a457e10a25703719d757d0607ba72820d3bb477933b5072111f94b89e84ff2"
+    },
+    {
+      "symbol": "CAT INU",
+      "name": "CAT INU",
+      "mint": "2ErbvXwHnT59uhMNMsRsnb6rqVu82SZz5v6HZr5Bpump",
+      "pool_address": "J3ibueSmuPeEJ6eav4XGxGFd7nM5sTKaUnQEzm6eDNJC",
+      "dex_name": "Pump.fun",
+      "category": "new",
+      "token_program": "TOKEN_2022",
+      "mint_authority_revoked": true,
+      "freeze_authority_revoked": true,
+      "transfer_fee_bps": 0,
+      "transfer_fee_authority_active": false,
+      "dangerous_extensions": [],
+      "price_usd": 1.2539400912293164e-06,
+      "reserve_in_usd": 996.47,
+      "volume_24h_usd": 64.61,
+      "turnover_ratio_24h": 0.065,
+      "price_change_24h_pct": -3.543,
+      "tx_total_24h": 5,
+      "unique_traders_24h": 3,
+      "tx_per_unique_trader_24h": 1.667,
+      "overall_risk_score": 26.4,
+      "safety_score": 73.6,
+      "risk_tier": "SAFE",
+      "grounded_ok": true,
+      "verified_claims": 23,
+      "attestation_sha256": "a2b1db06ad99eb995c76e3438f319b7dc73dc552374dec886da257be62f47261"
+    },
+    {
+      "symbol": "QGLOW",
+      "name": "Quantumglow",
+      "mint": "BagHghBtguvhb59u1PkWAWgDzHvU7tL6aZp7a3s4pump",
+      "pool_address": "2VehAavQsCe5kddeDCzTPqQPi3tRs2EJY27gCo6bKvCz",
+      "dex_name": "Pump.fun",
+      "category": "new",
+      "token_program": "TOKEN_2022",
+      "mint_authority_revoked": true,
+      "freeze_authority_revoked": true,
+      "transfer_fee_bps": 0,
+      "transfer_fee_authority_active": false,
+      "dangerous_extensions": [],
+      "price_usd": 2.6432524342005793e-06,
+      "reserve_in_usd": 2082.86,
+      "volume_24h_usd": 749.64,
+      "turnover_ratio_24h": 0.36,
+      "price_change_24h_pct": 59.219,
+      "tx_total_24h": 13,
+      "unique_traders_24h": 10,
+      "tx_per_unique_trader_24h": 1.3,
+      "overall_risk_score": 52.0,
+      "safety_score": 48.0,
+      "risk_tier": "HIGH_RISK",
+      "grounded_ok": true,
+      "verified_claims": 24,
+      "attestation_sha256": "a9865935abb1e29bd099bbfd4b4c56bc8dfac65d0cb554fcd78074560c8822d1"
+    },
+    {
+      "symbol": "Togashi",
+      "name": "Togashi Coin",
+      "mint": "DmFWYuyziYPfwAA8GYzoZqt6aU6M1XmRRZjhce2ypump",
+      "pool_address": "CZtYmiYZmCHcquN5WxpLpXk3dwqcEfu5HivGXfvpbqjH",
+      "dex_name": "Pump.fun",
+      "category": "new",
+      "token_program": "TOKEN_2022",
+      "mint_authority_revoked": true,
+      "freeze_authority_revoked": true,
+      "transfer_fee_bps": 0,
+      "transfer_fee_authority_active": false,
+      "dangerous_extensions": [],
+      "price_usd": 1.797762679313333e-06,
+      "reserve_in_usd": 0.0,
+      "volume_24h_usd": 1.89,
+      "turnover_ratio_24h": 0.0,
+      "price_change_24h_pct": 0.0,
+      "tx_total_24h": 1,
+      "unique_traders_24h": 1,
+      "tx_per_unique_trader_24h": 1.0,
+      "overall_risk_score": 26.4,
+      "safety_score": 73.6,
+      "risk_tier": "SAFE",
+      "grounded_ok": true,
+      "verified_claims": 23,
+      "attestation_sha256": "d70d7c30ddf7fa2a32f4cf14e0cb29ada694d65b0b44aa44fce98c7b1908d825"
+    },
+    {
+      "symbol": "KAGOB",
+      "name": "kagobal",
+      "mint": "7NgueiBsBvL8hRT9qw74gdeYonHzvMmv4RexQMgXpump",
+      "pool_address": "4A6KUrGVvqCMHrcrdXJL7Gc9sPRP8xdGSVBS9CyK1jzs",
+      "dex_name": "Pump.fun",
+      "category": "new",
+      "token_program": "TOKEN_2022",
+      "mint_authority_revoked": true,
+      "freeze_authority_revoked": true,
+      "transfer_fee_bps": 0,
+      "transfer_fee_authority_active": false,
+      "dangerous_extensions": [],
+      "price_usd": 2.8751742653509856e-06,
+      "reserve_in_usd": 2060.21,
+      "volume_24h_usd": 61.74,
+      "turnover_ratio_24h": 0.03,
+      "price_change_24h_pct": 40.664,
+      "tx_total_24h": 2,
+      "unique_traders_24h": 2,
+      "tx_per_unique_trader_24h": 1.0,
+      "overall_risk_score": 52.0,
+      "safety_score": 48.0,
+      "risk_tier": "HIGH_RISK",
+      "grounded_ok": true,
+      "verified_claims": 23,
+      "attestation_sha256": "18f4dea1c3b2bd5a5442fc60905fcceffc648d3fe4cca27139eb53c42f6842a6"
+    },
+    {
+      "symbol": "QUANTUMLANA",
+      "name": "Quantumlana",
+      "mint": "NUXj5baz4ufohyVM6m5RyZY2cA7txBogcvK74mppump",
+      "pool_address": "FZFLYMd4tkYKdtbmBirKMyqaf3waMsWraraq1GonEyz7",
+      "dex_name": "Pump.fun",
+      "category": "new",
+      "token_program": "TOKEN_2022",
+      "mint_authority_revoked": true,
+      "freeze_authority_revoked": true,
+      "transfer_fee_bps": 0,
+      "transfer_fee_authority_active": false,
+      "dangerous_extensions": [],
+      "price_usd": 2.3240160641080187e-06,
+      "reserve_in_usd": 1916.09,
+      "volume_24h_usd": 186.22,
+      "turnover_ratio_24h": 0.097,
+      "price_change_24h_pct": 0.0,
+      "tx_total_24h": 4,
+      "unique_traders_24h": 4,
+      "tx_per_unique_trader_24h": 1.0,
+      "overall_risk_score": 26.4,
+      "safety_score": 73.6,
+      "risk_tier": "SAFE",
+      "grounded_ok": true,
+      "verified_claims": 23,
+      "attestation_sha256": "20aa54836c8b96504ee5ff331fdb77d5779069d69b31a326bad48ef1d061eb50"
+    },
+    {
+      "symbol": "ZUNT",
+      "name": "Silto Zunta",
+      "mint": "73LM5oFgLjvcpXKTgJkKVKTGJPQHZB3tpUCzrjhh91iN",
+      "pool_address": "5626XbSQ3rVxbSKqnqkJtisPyVXCkqdcV3svgGqTFMKi",
+      "dex_name": "Pump.fun",
+      "category": "new",
+      "token_program": "TOKEN_2022",
+      "mint_authority_revoked": true,
+      "freeze_authority_revoked": true,
+      "transfer_fee_bps": 0,
+      "transfer_fee_authority_active": false,
+      "dangerous_extensions": [],
+      "price_usd": 1.8004234390345115e-06,
+      "reserve_in_usd": 1427.92,
+      "volume_24h_usd": 6.34,
+      "turnover_ratio_24h": 0.004,
+      "price_change_24h_pct": 0.0,
+      "tx_total_24h": 1,
+      "unique_traders_24h": 1,
+      "tx_per_unique_trader_24h": 1.0,
+      "overall_risk_score": 26.4,
+      "safety_score": 73.6,
+      "risk_tier": "SAFE",
+      "grounded_ok": true,
+      "verified_claims": 23,
+      "attestation_sha256": "e3bc6264d695758ba688e39bf671eee1a666d136361faa46d45c883b1d27ee8c"
+    },
+    {
+      "symbol": "WEB",
+      "name": "Warren Edward Buffett",
+      "mint": "DgM8L36of5HXTtRdQjYgBYpYUbo3ZWT4djHXk3G9xHzW",
+      "pool_address": "6sQXawWWoAwfmVohoxeppQegS6Zaikd9YSB3DNk1BNqk",
+      "dex_name": "PumpSwap",
+      "category": "new",
+      "token_program": "TOKEN_2022",
+      "mint_authority_revoked": true,
+      "freeze_authority_revoked": true,
+      "transfer_fee_bps": 0,
+      "transfer_fee_authority_active": false,
+      "dangerous_extensions": [],
+      "price_usd": 1.333165654074171e-05,
+      "reserve_in_usd": 25937.45,
+      "volume_24h_usd": 1020.29,
+      "turnover_ratio_24h": 0.039,
+      "price_change_24h_pct": 3.541,
+      "tx_total_24h": 82,
+      "unique_traders_24h": 71,
+      "tx_per_unique_trader_24h": 1.155,
+      "overall_risk_score": 19.7,
+      "safety_score": 80.3,
+      "risk_tier": "SAFE",
+      "grounded_ok": true,
+      "verified_claims": 22,
+      "attestation_sha256": "b883d0c2692800409e7a213d73891123a163fae51b9cce47335263520638929d"
+    },
+    {
+      "symbol": "QAL",
+      "name": "LITERALLY ON THE GIT READ LINK",
+      "mint": "49n6PHk2yjQxSv3JYYv75h2nwYnXSbTsmUZ5SQhepump",
+      "pool_address": "FoCrgmZqscij24epF1hVUMcKa9wyAU3hSNyiayBbKgLe",
+      "dex_name": "Pump.fun",
+      "category": "new",
+      "token_program": "TOKEN_2022",
+      "mint_authority_revoked": true,
+      "freeze_authority_revoked": true,
+      "transfer_fee_bps": 0,
+      "transfer_fee_authority_active": false,
+      "dangerous_extensions": [],
+      "price_usd": 3.398509003549228e-06,
+      "reserve_in_usd": 2518.82,
+      "volume_24h_usd": 597.74,
+      "turnover_ratio_24h": 0.237,
+      "price_change_24h_pct": 69.85,
+      "tx_total_24h": 11,
+      "unique_traders_24h": 5,
+      "tx_per_unique_trader_24h": 2.2,
+      "overall_risk_score": 52.0,
+      "safety_score": 48.0,
+      "risk_tier": "HIGH_RISK",
+      "grounded_ok": true,
+      "verified_claims": 24,
+      "attestation_sha256": "fe3c3b0ec4e45e5f84551e39fa163e1a63418b6cfb956a844cfb04462830ed40"
+    },
+    {
+      "symbol": "C/AI",
+      "name": "HE CLAIMED HIS COMPANY ON PF",
+      "mint": "Cfjw5NsitBmLiy5Y5H6Wzxuyatdk3gtkjPe4qhPTpump",
+      "pool_address": "pi2ib12roYbckd2Hej9nqFyBKcdqPNMZZguJzSwXefY",
+      "dex_name": "Pump.fun",
+      "category": "new",
+      "token_program": "TOKEN_2022",
+      "mint_authority_revoked": true,
+      "freeze_authority_revoked": true,
+      "transfer_fee_bps": 0,
+      "transfer_fee_authority_active": false,
+      "dangerous_extensions": [],
+      "price_usd": 3.4076114750555497e-06,
+      "reserve_in_usd": 2325.16,
+      "volume_24h_usd": 259.89,
+      "turnover_ratio_24h": 0.112,
+      "price_change_24h_pct": 64.913,
+      "tx_total_24h": 5,
+      "unique_traders_24h": 4,
+      "tx_per_unique_trader_24h": 1.25,
+      "overall_risk_score": 52.0,
+      "safety_score": 48.0,
+      "risk_tier": "HIGH_RISK",
+      "grounded_ok": true,
+      "verified_claims": 24,
+      "attestation_sha256": "942ee0ed8f7cd5bfae265ab6850a17b8623a95bf47512f1e22f64f4cb29a271c"
+    },
+    {
+      "symbol": "THOCOR",
+      "name": "ThornCoral",
+      "mint": "2LYL2DH4f7UZQGxbYEbrJeuCM6h5JCLwqHDQZgsqaEeW",
+      "pool_address": "H9NHwnAJonxQatC1W4PEdNWr72osqtxgDRRLQgaEdz78",
+      "dex_name": "Pump.fun",
+      "category": "new",
+      "token_program": "TOKEN_2022",
+      "mint_authority_revoked": true,
+      "freeze_authority_revoked": true,
+      "transfer_fee_bps": 0,
+      "transfer_fee_authority_active": false,
+      "dangerous_extensions": [],
+      "price_usd": 1.3474157190177851e-06,
+      "reserve_in_usd": 1079.01,
+      "volume_24h_usd": 101.46,
+      "turnover_ratio_24h": 0.094,
+      "price_change_24h_pct": -26.842,
+      "tx_total_24h": 4,
+      "unique_traders_24h": 2,
+      "tx_per_unique_trader_24h": 2.0,
+      "overall_risk_score": 52.0,
+      "safety_score": 48.0,
+      "risk_tier": "HIGH_RISK",
+      "grounded_ok": true,
+      "verified_claims": 23,
+      "attestation_sha256": "6fcbe41614dfcf034c9d83ccf4e6eed39b8e0a2c8351c47139d758225a6b1233"
+    },
+    {
+      "symbol": "YOYO",
+      "name": "Quantum Resistant Yoyo Coin",
+      "mint": "ACp7Aqz6NU7rbCgWKSnmMSwUG7rW98jUGp613Toobrj4",
+      "pool_address": "617LxWkKzfvwxtpgo6UEwLGbSCZcQLHPXG2MbZjCedFF",
+      "dex_name": "Pump.fun",
+      "category": "new",
+      "token_program": "TOKEN_2022",
+      "mint_authority_revoked": true,
+      "freeze_authority_revoked": true,
+      "transfer_fee_bps": 0,
+      "transfer_fee_authority_active": false,
+      "dangerous_extensions": [],
+      "price_usd": 1.8018204529363989e-06,
+      "reserve_in_usd": 1429.02,
+      "volume_24h_usd": 167.62,
+      "turnover_ratio_24h": 0.117,
+      "price_change_24h_pct": -15.512,
+      "tx_total_24h": 10,
+      "unique_traders_24h": 2,
+      "tx_per_unique_trader_24h": 5.0,
+      "overall_risk_score": 52.0,
+      "safety_score": 48.0,
+      "risk_tier": "HIGH_RISK",
+      "grounded_ok": true,
+      "verified_claims": 24,
+      "attestation_sha256": "9824899c18e9c7af99f2fd028e652ef2a438c32e9d2a37dd476b9421f8854075"
+    },
+    {
+      "symbol": "C/AI",
+      "name": "HE CLAIMED HIS COMPANY COIN HELL",
+      "mint": "68wcY7yXpxf3n2K94gfwZwmVtRJwkc25cT1Fi7mwpump",
+      "pool_address": "4mxRm7H85XK6aqgRy3K4VnJ6Lf9EifHqc9ciRtfbP82M",
+      "dex_name": "Pump.fun",
+      "category": "new",
+      "token_program": "TOKEN_2022",
+      "mint_authority_revoked": true,
+      "freeze_authority_revoked": true,
+      "transfer_fee_bps": 0,
+      "transfer_fee_authority_active": false,
+      "dangerous_extensions": [],
+      "price_usd": 1.9009474875086226e-06,
+      "reserve_in_usd": 1487.39,
+      "volume_24h_usd": 377.68,
+      "turnover_ratio_24h": 0.254,
+      "price_change_24h_pct": -1.883,
+      "tx_total_24h": 8,
+      "unique_traders_24h": 4,
+      "tx_per_unique_trader_24h": 2.0,
+      "overall_risk_score": 26.4,
+      "safety_score": 73.6,
+      "risk_tier": "SAFE",
+      "grounded_ok": true,
+      "verified_claims": 23,
+      "attestation_sha256": "4ef06ba52753a9a3b169be4d8d7680194677f8222e635575b39c7016a0013a55"
+    },
+    {
+      "symbol": "beer",
+      "name": "beer",
+      "mint": "zyqfEp4VJvvYinexpow2JB6uE4x3VUXfj1yu1VApump",
+      "pool_address": "39r3AP92ZXvVURY9wjACqHBgzewJtE8mp9TWqJvvE3B2",
+      "dex_name": "Pump.fun",
+      "category": "new",
+      "token_program": "TOKEN_2022",
+      "mint_authority_revoked": true,
+      "freeze_authority_revoked": true,
+      "transfer_fee_bps": 0,
+      "transfer_fee_authority_active": false,
+      "dangerous_extensions": [],
+      "price_usd": 1.694098605162267e-06,
+      "reserve_in_usd": 2771.06,
+      "volume_24h_usd": 352.07,
+      "turnover_ratio_24h": 0.127,
+      "price_change_24h_pct": 5.86,
+      "tx_total_24h": 33,
+      "unique_traders_24h": 3,
+      "tx_per_unique_trader_24h": 11.0,
+      "overall_risk_score": 30.4,
+      "safety_score": 69.6,
+      "risk_tier": "CAUTION",
+      "grounded_ok": true,
+      "verified_claims": 24,
+      "attestation_sha256": "aa9d61612636ced0132d6d7abb4445ad82ddea77b6a057d870b60574acfc2e10"
+    }
+  ],
+  "attribution": {
+    "coingecko_text": "Data provided by CoinGecko",
+    "coingecko_url": "https://www.coingecko.com/en/api",
+    "geckoterminal_text": "On-chain data provided by GeckoTerminal",
+    "geckoterminal_url": "https://www.geckoterminal.com"
+  }
+}

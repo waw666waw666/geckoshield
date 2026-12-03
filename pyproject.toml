@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "geckoshield"
+version = "0.1.0"
+description = "Zero-Hallucination Solana Long-Tail Token & Pool Security Due-Diligence Agent, Cryptographic Citation Verifier, MCP Server, and Risk-Gated Solana Actions/Blinks"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+  { name = "GeckoShield Contributors" }
+]
+dependencies = [
+  "fastapi>=0.115.0",
+  "uvicorn>=0.30.0",
+  "httpx>=0.27.0",
+  "pydantic>=2.8.0",
+  "matplotlib>=3.9.0",
+  "pillow>=10.4.0",
+  "cryptography>=42.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.3.0",
+]
+
+[project.scripts]
+geckoshield-mcp = "geckoshield.mcp_server:main"
+geckoshield-api = "geckoshield.api:main"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-ra"

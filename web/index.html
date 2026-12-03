@@ -1,0 +1,707 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GeckoShield — Solana Long-Tail Security &amp; Grounded Audit Console</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' fill='none'%3E%3Crect width='32' height='32' rx='7' fill='%2309090B'/%3E%3Cpath d='M16 5L25 8.5V15.5C25 21.2 21.1 25.7 16 27.5C10.9 25.7 7 21.2 7 15.5V8.5L16 5Z' stroke='%2310B981' stroke-width='2' stroke-linejoin='round'/%3E%3Cpath d='M12 16.2L14.8 19L20.5 13' stroke='%2310B981' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('geckoshield-theme');
+        if (saved === 'light' || saved === 'dark') {
+          document.documentElement.setAttribute('data-theme', saved);
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top Command Bar -->
+    <header class="topbar">
+      <div class="topbar-brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3L20 6.5V12.5C20 17.5 16.6 21.2 12 22.5C7.4 21.2 4 17.5 4 12.5V6.5L12 3Z"></path>
+            <path d="M9 12.2L11.2 14.4L15.6 9.8"></path>
+          </svg>
+        </span>
+        <div class="brand-copy">
+          <span class="brand-name">GeckoShield</span>
+          <span class="brand-net">Solana Mainnet</span>
+        </div>
+      </div>
+
+      <nav class="console-nav" aria-label="Primary Console Views">
+        <button type="button" class="nav-tab is-active" data-view-target="radar" aria-pressed="true">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="9"></circle>
+            <circle cx="12" cy="12" r="4.5"></circle>
+            <path d="M12 12L18.5 6.5"></path>
+          </svg>
+          <span>Long-Tail Pool Radar</span>
+        </button>
+        <button type="button" class="nav-tab" data-view-target="dossier" aria-pressed="false">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"></path>
+            <path d="M14 3v5h5"></path>
+            <path d="M9 13h6"></path>
+            <path d="M9 17h4"></path>
+          </svg>
+          <span>Token Forensic Dossier</span>
+        </button>
+        <button type="button" class="nav-tab" data-view-target="mcplab" aria-pressed="false">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M9 3h6"></path>
+            <path d="M10 3v6l-4.5 7.8A2 2 0 0 0 7.2 20h9.6a2 2 0 0 0 1.7-3.2L14 9V3"></path>
+            <path d="M8.5 14h7"></path>
+          </svg>
+          <span>Hallucination Gate &amp; MCP Lab</span>
+        </button>
+        <button type="button" class="nav-tab" data-view-target="blinks" aria-pressed="false">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M13 2L4 14h7l-1 8 10-12h-7l0-8z"></path>
+          </svg>
+          <span>Solana Blinks &amp; Benchmarks</span>
+        </button>
+      </nav>
+
+      <div class="topbar-actions">
+        <button type="button" class="btn btn-ghost btn-sm" id="globalRefreshBtn" aria-label="Refresh active view data">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12a9 9 0 1 1-2.64-6.36"></path>
+            <path d="M21 3v6h-6"></path>
+          </svg>
+          <span>Refresh</span>
+        </button>
+
+        <button type="button" class="btn btn-ghost btn-icon btn-sm" id="themeToggleBtn" aria-label="Toggle color theme">
+          <svg class="icon-sun" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path>
+          </svg>
+          <svg class="icon-moon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"></path>
+          </svg>
+        </button>
+
+        <div class="wallet-anchor">
+          <button type="button" class="btn btn-primary btn-sm" id="walletBtn" aria-haspopup="dialog" aria-expanded="false" aria-controls="walletPopover">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="6" width="18" height="13" rx="2"></rect>
+              <path d="M16 12.5h5"></path>
+              <path d="M6 6V5a2 2 0 0 1 2-2h9"></path>
+            </svg>
+            <span id="walletBtnLabel">Solflare Wallet</span>
+          </button>
+
+          <div class="wallet-popover" id="walletPopover" role="dialog" aria-label="Solflare Wallet Standard" hidden>
+            <div class="popover-head">
+              <div>
+                <div class="popover-title">Solflare / Wallet Standard</div>
+                <div class="popover-sub" id="walletDetectStatus">Checking browser wallet providers...</div>
+              </div>
+              <button type="button" class="btn btn-ghost btn-icon btn-xs" id="walletCloseBtn" aria-label="Close wallet menu">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M18 6L6 18M6 6l12 12"></path>
+                </svg>
+              </button>
+            </div>
+            <div class="popover-body">
+              <div class="kv-row">
+                <span class="kv-label">Mode</span>
+                <span class="badge badge-info" id="walletModeBadge">Read-Only Simulation</span>
+              </div>
+              <div class="kv-row">
+                <span class="kv-label">Signer</span>
+                <div class="mono-inline">
+                  <span class="mono" id="walletPubkeyDisplay">9WzD...AWWM</span>
+                  <button type="button" class="copy-mini" id="walletCopyBtn" aria-label="Copy signer address">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <rect x="9" y="9" width="11" height="11" rx="2"></rect>
+                      <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                    </svg>
+                  </button>
+                </div>
+              </div>
+              <div class="popover-note" id="walletNote">
+                Read-only simulation builds and validates real Solana Memo transactions via Mainnet RPC without requiring private keys.
+              </div>
+              <div class="popover-actions">
+                <button type="button" class="btn btn-primary btn-sm" id="walletConnectAction">Connect Solflare</button>
+                <button type="button" class="btn btn-subtle btn-sm" id="walletSimAction">Use Simulation Signer</button>
+                <button type="button" class="btn btn-danger-soft btn-sm" id="walletDisconnectAction" hidden>Disconnect</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Single-Screen Workspace -->
+    <main class="workspace">
+      <!-- VIEW 1: LONG-TAIL POOL RADAR -->
+      <section class="view-pane" id="view-radar" data-view="radar" aria-label="Long-Tail Pool Radar">
+        <div class="kpi-strip">
+          <div class="kpi-panel">
+            <div class="kpi-top">
+              <span class="kpi-label">SOL Spot (CoinGecko)</span>
+              <span class="badge badge-neutral" id="kpiSolChange">--</span>
+            </div>
+            <div class="kpi-value mono" id="kpiSolPrice">--</div>
+            <div class="kpi-meta" id="kpiSolVol">24h Vol: --</div>
+          </div>
+          <div class="kpi-panel">
+            <div class="kpi-top">
+              <span class="kpi-label">Live Solana Pools Audited</span>
+              <span class="badge badge-info" id="kpiPoolsBreakdown">--</span>
+            </div>
+            <div class="kpi-value mono" id="kpiPoolsCount">--</div>
+            <div class="kpi-meta" id="kpiPoolsSub">Trending + New Pools on Mainnet</div>
+          </div>
+          <div class="kpi-panel">
+            <div class="kpi-top">
+              <span class="kpi-label">Token-2022 &amp; Risk Alerts</span>
+              <span class="badge badge-danger" id="kpiAlertRatio">--</span>
+            </div>
+            <div class="kpi-value mono" id="kpiAlertsCount">--</div>
+            <div class="kpi-meta" id="kpiAlertsSub">Wash turnover, authorities &amp; extensions</div>
+          </div>
+          <div class="kpi-panel">
+            <div class="kpi-top">
+              <span class="kpi-label">Hallucination Gate Accuracy</span>
+              <span class="badge badge-safe" id="kpiGateBadge">Verified</span>
+            </div>
+            <div class="kpi-value mono" id="kpiGateAccuracy">--</div>
+            <div class="kpi-meta" id="kpiGateSub">Synthetic fabrication catch benchmark</div>
+          </div>
+        </div>
+
+        <div class="radar-grid">
+          <!-- Left 62%: Live Long-Tail Pool Risk Table -->
+          <div class="panel panel-flex">
+            <div class="panel-header">
+              <div class="panel-title-group">
+                <h2 class="panel-title">Live Solana Long-Tail Pool Risk Feed</h2>
+                <span class="count-pill mono" id="radarVisibleCount">0 / 0</span>
+              </div>
+              <div class="toolbar-inline">
+                <div class="search-box">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="11" cy="11" r="7"></circle>
+                    <path d="M21 21l-4.35-4.35"></path>
+                  </svg>
+                  <input type="text" id="radarSearchInput" class="search-input" placeholder="Filter token, mint, DEX..." autocomplete="off">
+                  <button type="button" class="search-clear" id="radarSearchClear" aria-label="Clear filter" hidden>Clear</button>
+                </div>
+                <div class="segmented" role="group" aria-label="Pool category filter" id="radarFilterGroup">
+                  <button type="button" class="seg-btn is-active" data-filter="all">All</button>
+                  <button type="button" class="seg-btn" data-filter="trending">Trending</button>
+                  <button type="button" class="seg-btn" data-filter="new_pools">New Pools</button>
+                  <button type="button" class="seg-btn" data-filter="flagged">Flagged Anomalies</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="table-wrap scroll-area">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Token / Pair</th>
+                    <th>Mint</th>
+                    <th>Program</th>
+                    <th class="num">Liquidity</th>
+                    <th class="num">24h Volume</th>
+                    <th class="num">Vol / Liq</th>
+                    <th>Risk Tier</th>
+                    <th class="col-action">Action</th>
+                  </tr>
+                </thead>
+                <tbody id="radarTableBody">
+                  <tr>
+                    <td colspan="8" class="empty-cell">Loading live Solana pools from CoinGecko &amp; GeckoTerminal...</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- Right 38%: Watchlist + Attribution & Live Telemetry -->
+          <div class="radar-side">
+            <div class="panel panel-flex">
+              <div class="panel-header">
+                <div class="panel-title-group">
+                  <h2 class="panel-title">Wash-Volume &amp; Rug Signal Watchlist</h2>
+                  <span class="count-pill badge-danger mono" id="watchlistCount">0</span>
+                </div>
+                <span class="panel-hint">Turnover, authority &amp; Token-2022 alerts</span>
+              </div>
+              <div class="watchlist-body scroll-area" id="watchlistContainer">
+                <div class="empty-state">Scanning long-tail pools for wash-volume and extension anomalies...</div>
+              </div>
+            </div>
+
+            <div class="panel panel-telemetry">
+              <div class="panel-header">
+                <div class="panel-title-group">
+                  <h2 class="panel-title">CoinGecko Attribution &amp; Live Feed Telemetry</h2>
+                </div>
+                <button type="button" class="btn btn-subtle btn-xs" id="telemetryRefreshBtn">Refresh Feed</button>
+              </div>
+              <div class="telemetry-grid">
+                <div class="telemetry-cell">
+                  <span class="telemetry-label">CoinGecko Tier</span>
+                  <span class="telemetry-val mono" id="telApiTier">--</span>
+                </div>
+                <div class="telemetry-cell">
+                  <span class="telemetry-label">Solana Mainnet Slot</span>
+                  <span class="telemetry-val mono" id="telSolanaSlot">--</span>
+                </div>
+                <div class="telemetry-cell">
+                  <span class="telemetry-label">Feed Sync (UTC)</span>
+                  <span class="telemetry-val mono" id="telTimestamp">--</span>
+                </div>
+                <div class="telemetry-cell">
+                  <span class="telemetry-label">On-Chain Inspector</span>
+                  <span class="telemetry-val mono" id="telRpcMode">SPL + Token-2022 RPC</span>
+                </div>
+              </div>
+              <div class="attribution-card-strip">
+                <div class="attribution-links">
+                  <a href="https://www.coingecko.com/en/api" target="_blank" rel="noopener noreferrer" class="attr-link">
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <circle cx="12" cy="12" r="9"></circle>
+                      <path d="M9.5 10h.01M14.5 10h.01M8.5 14.5c1 1.2 2.2 1.8 3.5 1.8s2.5-.6 3.5-1.8"></path>
+                    </svg>
+                    <span>Data provided by CoinGecko</span>
+                  </a>
+                  <span class="attr-sep" aria-hidden="true">/</span>
+                  <a href="https://www.geckoterminal.com" target="_blank" rel="noopener noreferrer" class="attr-link">
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M4 17l5-5 4 4 7-8"></path>
+                      <path d="M15 8h5v5"></path>
+                    </svg>
+                    <span>On-chain data provided by GeckoTerminal</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- VIEW 2: TOKEN FORENSIC DOSSIER -->
+      <section class="view-pane" id="view-dossier" data-view="dossier" aria-label="Token Forensic Dossier" hidden>
+        <div class="panel lookup-bar">
+          <div class="lookup-top">
+            <form id="auditLookupForm" class="lookup-form">
+              <div class="lookup-input-wrap">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="11" cy="11" r="7"></circle>
+                  <path d="M21 21l-4.35-4.35"></path>
+                </svg>
+                <input type="text" id="dossierMintInput" class="lookup-input mono" placeholder="Enter Solana SPL or Token-2022 Mint Address (Base58)..." autocomplete="off">
+                <button type="button" class="search-clear" id="dossierMintClear" aria-label="Clear mint input" hidden>Clear</button>
+              </div>
+              <button type="submit" class="btn btn-primary btn-sm" id="runAuditBtn">Run Grounded Audit</button>
+            </form>
+
+            <div class="dossier-identity" id="dossierIdentity">
+              <span class="identity-symbol" id="dossierSymbol">--</span>
+              <span class="identity-name" id="dossierName">Select a pool or enter a mint</span>
+              <button type="button" class="mono-chip" id="dossierMintCopyBtn" aria-label="Copy audited mint address">
+                <span class="mono" id="dossierMintShort">--</span>
+              </button>
+              <span class="badge badge-neutral" id="dossierTierBadge">PENDING</span>
+              <span class="badge badge-safe" id="dossierGroundedBadge">100% Grounded</span>
+              <button type="button" class="btn btn-subtle btn-xs" id="dossierToMcpBtn">Test in Gate</button>
+              <button type="button" class="btn btn-subtle btn-xs" id="dossierToBlinkBtn">Blink Attest</button>
+            </div>
+          </div>
+
+          <div class="quick-picks" id="dossierQuickPicks" aria-label="Quick-pick audited Mainnet tokens">
+            <span class="quick-label">Audited Mainnet Tokens</span>
+          </div>
+        </div>
+
+        <div class="dossier-grid">
+          <!-- Left 50%: On-Chain Security Matrix + 6-Dimension Breakdown -->
+          <div class="dossier-col">
+            <div class="panel">
+              <div class="panel-header">
+                <div class="panel-title-group">
+                  <h2 class="panel-title">On-Chain Solana SPL / Token-2022 Security Matrix</h2>
+                  <span class="badge badge-neutral" id="matrixProgramBadge">--</span>
+                </div>
+                <span class="panel-hint mono" id="matrixSlotLabel">Slot --</span>
+              </div>
+              <div class="matrix-grid" id="securityMatrixGrid">
+                <div class="matrix-cell">
+                  <span class="matrix-key">Owner Program</span>
+                  <span class="matrix-val mono" id="matOwnerProgram">--</span>
+                </div>
+                <div class="matrix-cell">
+                  <span class="matrix-key">Mint Authority</span>
+                  <span class="matrix-val mono" id="matMintAuth">--</span>
+                </div>
+                <div class="matrix-cell">
+                  <span class="matrix-key">Freeze Authority</span>
+                  <span class="matrix-val mono" id="matFreezeAuth">--</span>
+                </div>
+                <div class="matrix-cell">
+                  <span class="matrix-key">Supply / Decimals</span>
+                  <span class="matrix-val mono" id="matSupply">--</span>
+                </div>
+                <div class="matrix-cell">
+                  <span class="matrix-key">Liquidity USD</span>
+                  <span class="matrix-val mono" id="matLiquidity">--</span>
+                </div>
+                <div class="matrix-cell">
+                  <span class="matrix-key">24h Vol / Liq</span>
+                  <span class="matrix-val mono" id="matTurnover">--</span>
+                </div>
+                <div class="matrix-cell">
+                  <span class="matrix-key">Pool Age</span>
+                  <span class="matrix-val mono" id="matPoolAge">--</span>
+                </div>
+                <div class="matrix-cell">
+                  <span class="matrix-key">Top-10 Holders</span>
+                  <span class="matrix-val mono" id="matTop10">--</span>
+                </div>
+              </div>
+              <div class="extensions-strip">
+                <span class="matrix-key">Token-2022 Extensions</span>
+                <div class="ext-chips" id="matExtensions">
+                  <span class="badge badge-neutral">None detected</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="panel panel-flex">
+              <div class="panel-header">
+                <div class="panel-title-group">
+                  <h2 class="panel-title">6-Dimension Risk Breakdown</h2>
+                </div>
+                <div class="score-summary">
+                  <span class="score-label" id="dimScoreLabel">Safety Score</span>
+                  <span class="score-num mono" id="dimOverallScore">-- / 100</span>
+                </div>
+              </div>
+              <div class="dimensions-list scroll-area" id="dimensionsList">
+                <div class="empty-state">Run an audit to compute 6-dimension risk scores.</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right 50%: Zero-Hallucination Memo + SHA-256 Evidence Provenance Ledger -->
+          <div class="dossier-col">
+            <div class="panel panel-flex panel-memo">
+              <div class="panel-header">
+                <div class="panel-title-group">
+                  <h2 class="panel-title">Zero-Hallucination Due-Diligence Memo</h2>
+                  <span class="badge badge-safe" id="memoGroundPill">100% Grounded</span>
+                </div>
+                <div class="toolbar-inline">
+                  <span class="panel-hint">Click citation chips to inspect hash</span>
+                  <button type="button" class="btn btn-subtle btn-xs" id="copyMemoBtn">Copy Memo</button>
+                </div>
+              </div>
+              <div class="memo-body scroll-area" id="memoRenderArea">
+                <div class="empty-state">Grounded due-diligence memo with inline [CG-xx] / [SOL-xx] citations will appear here.</div>
+              </div>
+            </div>
+
+            <div class="panel panel-flex panel-ledger">
+              <div class="panel-header">
+                <div class="panel-title-group">
+                  <h2 class="panel-title">Cryptographic SHA-256 Evidence Provenance Ledger</h2>
+                  <span class="count-pill mono" id="evidenceCountPill">0</span>
+                </div>
+                <span class="panel-hint">Immutable source hashes bound to claims</span>
+              </div>
+              <div class="table-wrap scroll-area">
+                <table class="data-table data-table-compact">
+                  <thead>
+                    <tr>
+                      <th>Citation</th>
+                      <th>Source Endpoint</th>
+                      <th>Slot / UTC</th>
+                      <th>Raw Value</th>
+                      <th class="col-action">SHA-256 Digest</th>
+                    </tr>
+                  </thead>
+                  <tbody id="evidenceTableBody">
+                    <tr>
+                      <td colspan="5" class="empty-cell">No evidence records loaded.</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- VIEW 3: HALLUCINATION GATE & MCP LAB -->
+      <section class="view-pane" id="view-mcplab" data-view="mcplab" aria-label="Hallucination Gate and MCP Lab" hidden>
+        <div class="mcplab-grid">
+          <!-- Left 52%: Citation Verifier Sandbox -->
+          <div class="panel panel-flex">
+            <div class="panel-header">
+              <div class="panel-title-group">
+                <h2 class="panel-title">Zero-Hallucination Citation Verifier Sandbox</h2>
+                <span class="badge badge-neutral mono" id="labActiveTokenBadge">No token selected</span>
+              </div>
+              <div class="toolbar-inline">
+                <button type="button" class="btn btn-subtle btn-xs" id="labResetMemoBtn">Reset Memo</button>
+                <button type="button" class="btn btn-warn-soft btn-xs" id="labInjectBtn">Inject Fake Price / Liquidity Hallucination</button>
+                <button type="button" class="btn btn-primary btn-xs" id="labVerifyBtn">Verify Grounding</button>
+              </div>
+            </div>
+
+            <div class="lab-editor-wrap">
+              <div class="subbar">
+                <span class="subbar-label">Editable Due-Diligence Memo Under Audit</span>
+                <span class="subbar-meta mono" id="labEditorMeta">0 chars / 0 citations</span>
+              </div>
+              <textarea id="labMemoTextarea" class="code-textarea mono" spellcheck="false" placeholder="Grounded memo loads here automatically from the audited token..."></textarea>
+            </div>
+
+            <div class="lab-verdict-section">
+              <div class="verdict-banner" id="labVerdictBanner">
+                <div class="verdict-main">
+                  <span class="badge badge-neutral" id="labVerdictBadge">READY</span>
+                  <span class="verdict-headline" id="labVerdictHeadline">Click Verify Grounding or inject a synthetic hallucination to test the gate.</span>
+                </div>
+                <div class="verdict-stats mono" id="labVerdictStats">Verified: 0 | Blocked: 0</div>
+              </div>
+
+              <div class="verdict-columns">
+                <div class="verdict-col">
+                  <div class="subbar">
+                    <span class="subbar-label">Verified Claims</span>
+                    <span class="count-pill badge-safe mono" id="labVerifiedCount">0</span>
+                  </div>
+                  <div class="claim-list scroll-area" id="labVerifiedList">
+                    <div class="empty-state">Verified numeric and authority claims will list here.</div>
+                  </div>
+                </div>
+                <div class="verdict-col">
+                  <div class="subbar">
+                    <span class="subbar-label">Ungrounded / Fabricated Flags</span>
+                    <span class="count-pill badge-danger mono" id="labFlaggedCount">0</span>
+                  </div>
+                  <div class="claim-list scroll-area" id="labFlaggedList">
+                    <div class="empty-state">Zero ungrounded fabrications detected.</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right 48%: Live geckoshield-mcp Tool Inspector & Runner -->
+          <div class="panel panel-flex">
+            <div class="panel-header">
+              <div class="panel-title-group">
+                <h2 class="panel-title">Live geckoshield-mcp Tool Inspector &amp; Runner</h2>
+                <span class="badge badge-info mono" id="mcpToolCountBadge">5 Tools</span>
+              </div>
+              <span class="panel-hint mono">MCP JSON-RPC / HTTP Bridge</span>
+            </div>
+
+            <div class="mcp-selector-wrap">
+              <div class="subbar">
+                <span class="subbar-label">Select MCP Tool</span>
+                <span class="subbar-meta" id="mcpSelectedName">--</span>
+              </div>
+              <div class="mcp-tool-grid" id="mcpToolButtons" role="group" aria-label="MCP Tools"></div>
+              <div class="mcp-tool-desc" id="mcpToolDesc">Loading MCP tool registry from /api/mcp/tools...</div>
+            </div>
+
+            <div class="mcp-args-wrap">
+              <div class="subbar">
+                <span class="subbar-label">Tool Arguments (JSON)</span>
+                <div class="toolbar-inline">
+                  <button type="button" class="btn btn-subtle btn-xs" id="mcpFormatJsonBtn">Format JSON</button>
+                  <button type="button" class="btn btn-primary btn-xs" id="mcpExecuteBtn">Execute MCP Tool</button>
+                </div>
+              </div>
+              <textarea id="mcpArgsTextarea" class="code-textarea code-textarea-sm mono" spellcheck="false">{}</textarea>
+            </div>
+
+            <div class="mcp-output-wrap">
+              <div class="subbar">
+                <div class="toolbar-inline">
+                  <span class="subbar-label">Execution Output</span>
+                  <span class="badge badge-neutral mono" id="mcpExecStatus">IDLE</span>
+                  <span class="subbar-meta mono" id="mcpExecLatency">-- ms</span>
+                </div>
+                <button type="button" class="btn btn-subtle btn-xs" id="mcpCopyOutputBtn">Copy JSON</button>
+              </div>
+              <pre class="json-viewer mono scroll-area" id="mcpOutputPre">// Select an MCP tool and click Execute MCP Tool to inspect live output.</pre>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- VIEW 4: SOLANA BLINKS & BENCHMARKS -->
+      <section class="view-pane" id="view-blinks" data-view="blinks" aria-label="Solana Blinks and Benchmarks" hidden>
+        <div class="blinks-grid">
+          <!-- Left 46%: Solana Actions / Blinks v2 Risk-Gated Attestation Preview -->
+          <div class="panel panel-flex">
+            <div class="panel-header">
+              <div class="panel-title-group">
+                <h2 class="panel-title">Solana Actions / Blinks v2 Risk-Gated Attestation</h2>
+                <span class="badge badge-info">Spec v2</span>
+              </div>
+              <button type="button" class="btn btn-subtle btn-xs" id="blinkReloadBtn">Reload Blink</button>
+            </div>
+
+            <div class="blink-token-strip" id="blinkTokenChips" aria-label="Select token for Blink preview">
+              <span class="quick-label">Target Token</span>
+            </div>
+
+            <div class="blink-preview-shell">
+              <div class="blink-header-bar">
+                <div class="blink-brand-row">
+                  <span class="blink-emblem" aria-hidden="true">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M12 3L20 6.5V12.5C20 17.5 16.6 21.2 12 22.5C7.4 21.2 4 17.5 4 12.5V6.5L12 3Z"></path>
+                      <path d="M9 12.2L11.2 14.4L15.6 9.8"></path>
+                    </svg>
+                  </span>
+                  <div>
+                    <div class="blink-domain mono" id="blinkEndpointLabel">GET /api/actions/attest/--</div>
+                    <div class="blink-title" id="blinkTitle">Solana Memo Security Attestation</div>
+                  </div>
+                </div>
+                <span class="badge badge-neutral" id="blinkRiskGateBadge">CHECKING</span>
+              </div>
+
+              <p class="blink-desc" id="blinkDesc">Loading Solana Actions metadata and risk gate verdict...</p>
+
+              <div class="blink-gate-box" id="blinkGateBox">
+                <div class="blink-gate-head">
+                  <span class="blink-gate-title" id="blinkGateTitle">Risk Gate Status</span>
+                  <span class="mono blink-gate-score" id="blinkGateScore">--</span>
+                </div>
+                <ul class="blink-reasons" id="blinkReasonsList"></ul>
+              </div>
+
+              <div class="blink-action-row">
+                <button type="button" class="btn btn-primary btn-sm" id="blinkBuildTxBtn">Build Memo Attestation TX</button>
+                <button type="button" class="btn btn-subtle btn-sm" id="blinkSignBtn" disabled>Sign with Solflare</button>
+                <span class="blink-signer-note mono" id="blinkSignerNote">Signer: Simulation</span>
+              </div>
+            </div>
+
+            <div class="blink-tx-section">
+              <div class="subbar">
+                <div class="toolbar-inline">
+                  <span class="subbar-label">Memo Transaction &amp; RPC Simulation</span>
+                  <span class="badge badge-neutral mono" id="blinkSimStatus">NOT BUILT</span>
+                </div>
+                <button type="button" class="btn btn-subtle btn-xs" id="blinkCopyTxBtn" disabled>Copy Base64 TX</button>
+              </div>
+              <div class="blink-tx-body scroll-area" id="blinkTxBody">
+                <div class="empty-state">Select a safe or caution token and click Build Memo Attestation TX to construct a Solana MemoSq4g... transaction and run RPC simulateTransaction.</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right 54%: Pure Offline Inline SVG Benchmarks & Scorecard -->
+          <div class="blinks-side">
+            <div class="scorecard-strip">
+              <div class="scorecard-item">
+                <span class="kpi-label">Hallucination Catch Rate</span>
+                <div class="scorecard-val mono" id="bmCatchRate">--</div>
+                <span class="kpi-meta" id="bmCatchMeta">Synthetic fabrication test</span>
+              </div>
+              <div class="scorecard-item">
+                <span class="kpi-label">Token-2022 Backdoor Recall</span>
+                <div class="scorecard-val mono" id="bmT22Recall">--</div>
+                <span class="kpi-meta" id="bmT22Meta">Extension parser verification</span>
+              </div>
+              <div class="scorecard-item">
+                <span class="kpi-label">Live Mainnet Pool Coverage</span>
+                <div class="scorecard-val mono" id="bmCoverage">--</div>
+                <span class="kpi-meta" id="bmCoverageMeta">Audited Solana pools</span>
+              </div>
+            </div>
+
+            <div class="charts-row">
+              <div class="panel chart-panel">
+                <div class="panel-header">
+                  <h2 class="panel-title">Risk Tier Distribution</h2>
+                  <span class="panel-hint mono" id="chartDistHint">Live dataset</span>
+                </div>
+                <div class="svg-chart-wrap" id="chartRiskDist"></div>
+              </div>
+              <div class="panel chart-panel">
+                <div class="panel-header">
+                  <h2 class="panel-title">Top Wash-Volume Turnover (Vol / Liq)</h2>
+                  <span class="panel-hint mono">Anomaly threshold: 10x</span>
+                </div>
+                <div class="svg-chart-wrap" id="chartTurnover"></div>
+              </div>
+            </div>
+
+            <div class="panel panel-flex">
+              <div class="panel-header">
+                <div class="panel-title-group">
+                  <h2 class="panel-title">Audited Mainnet Benchmark Dataset</h2>
+                  <span class="count-pill mono" id="bmTableCount">0</span>
+                </div>
+                <span class="panel-hint">Click Audit to inspect full forensic dossier</span>
+              </div>
+              <div class="table-wrap scroll-area">
+                <table class="data-table data-table-compact">
+                  <thead>
+                    <tr>
+                      <th>Token</th>
+                      <th>Program</th>
+                      <th class="num">Liquidity</th>
+                      <th class="num">Vol / Liq</th>
+                      <th class="num">Score</th>
+                      <th>Tier</th>
+                      <th class="col-action">Action</th>
+                    </tr>
+                  </thead>
+                  <tbody id="bmTableBody">
+                    <tr>
+                      <td colspan="7" class="empty-cell">Loading benchmark dataset from /api/benchmark...</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Permanent Compliance Attribution & Runtime Telemetry Footer -->
+    <footer class="status-footer">
+      <div class="footer-attribution">
+        <a href="https://www.coingecko.com/en/api" target="_blank" rel="noopener noreferrer" class="footer-attr-link">Data provided by CoinGecko</a>
+        <span class="footer-sep" aria-hidden="true">|</span>
+        <a href="https://www.geckoterminal.com" target="_blank" rel="noopener noreferrer" class="footer-attr-link">On-chain data provided by GeckoTerminal</a>
+      </div>
+      <div class="footer-telemetry mono">
+        <span id="footerApiTier">Tier: --</span>
+        <span class="footer-sep" aria-hidden="true">|</span>
+        <span id="footerSlot">Slot: --</span>
+        <span class="footer-sep" aria-hidden="true">|</span>
+        <span id="footerSync">Sync: --</span>
+        <span class="footer-sep" aria-hidden="true">|</span>
+        <span id="footerWallet">Wallet: Read-Only Sim</span>
+      </div>
+    </footer>
+  </div>
+
+  <div class="toast-region" id="toastRegion" aria-live="polite" aria-atomic="true"></div>
+  <script src="/app.js"></script>
+</body>
+</html>
